@@ -1,2 +1,5 @@
 * Domain Research
-Design Process
+* Design Process
+* Concept Design
+* Prototyping
+* Social and Mobile Theory
