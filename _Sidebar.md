@@ -1,5 +1,5 @@
-* [[Domain Research]]
-* [[Design Process]]
+1. [[Domain Research]]
+[[Design Process]]
 * Concept Design
 * Prototyping
 * Social and Mobile Theory
