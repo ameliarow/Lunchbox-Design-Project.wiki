@@ -1,5 +1,18 @@
-# User Research
+# User Research + Establishing Requirements
 
-# Low Fidelity Prototype
+## Summary
+The following methods of evaluation were ...
 
-# High Fidelity Prototype
+**MIRO**
+
+## Qualitative Interviews
+
+## Video Observations
+
+## School Lunchbox Photo Study
+
+## User Observations
+
+## User Survey
+
+## Initial Design Concept Requirements 
