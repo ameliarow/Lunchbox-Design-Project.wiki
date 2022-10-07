@@ -8,8 +8,8 @@
 
 ## Refined Low-Fidelity Paper Prototype
 
-### Evaluation with Users
+## Low-Fidelity Prototype Evaluation with Users
 
-**Low-Fi Testing Protocol**
+### Low-Fi Testing Protocol
 
-**Changes Made in Response to Feedback**
+### Changes Made in Response to Feedback
