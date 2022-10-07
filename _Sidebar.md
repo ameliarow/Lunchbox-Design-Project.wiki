@@ -1,5 +1,8 @@
 1. [[Domain Research]]
 2. [[User Research and Establishing Requirements]]
-3. Concept Design
-4. Prototyping
-5. Social and Mobile Theory
+3. [[Initial Design]]
+4. [[Low-Fidelity Prototype and Evaluation]]
+5. [[Medium-Fidelity Prototype and Evaluation]]
+6. [[Experience Prototyping]]
+7. [[High-Fidelity Prototype and Evaluation]]
+8. [[Future Considerations and References]]
