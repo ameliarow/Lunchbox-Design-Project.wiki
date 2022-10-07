@@ -1,4 +1,4 @@
-# User Research + Establishing Requirements
+
 
 ## Summary
 The following methods of evaluation were ...
