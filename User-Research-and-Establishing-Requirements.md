@@ -63,4 +63,37 @@ An online survey was designed for high school students to complete in order to b
 
 With 14 high school student respondents, survey findings were extremely useful in generating important insights into the attitudes and behaviours of high school students. It was clearly identified that the majority of students possessed unhealthy eating habits, with over 57% of respondents describing their school friends' lunchboxes as unhealthy. Over 85% of respondents stated that they want to have healthier lunchboxes, with the main improvement suggested as adding more vegetables (71.4%), more protein (50%) and more fruit (42.9%). Most students' lunchbox contents had little variety and were relatively unhealthy, with white bread sandwiches, one piece of fruit and biscuits, candy and chips as common lunchbox components. Vegetables and dairy were common food components that students were lacking. Overall, the survey was extremely useful and helped showcase that students want to eat healthy but struggle with a lack of time. However, all students except one commented that meal planning their lunchboxes would be helpful in helping them to make healthier choices.
 
+## User Research Insights and Affinity Diagram
+From the user research findings, an affinity diagram was created and continually updated to analyse key research insights from each evaluation method and collate main findings that were generated. This diagram was extremely useful in better understanding user pain points, needs, current behaviours, goals and desires. 
+
+The following key findings were generated:
+* Parents struggling to pack healthy lunch boxes due to lack of time, knowledge and overwhelm, leading to increased rates of unhealthy eating habits observant in unhealthy packed lunches
+* parents are also struggling to pack healthy lunches for themselves during their work day
+* Current school and work lunchboxes lack the five food groups, especially vegetable and dairy food groups and are extremely unhealthy (particularly school lunchboxes)
+* Most families do not have an organised plan when it comes to lunchbox planning but would be interested in following a plan if it makes their mornings less hectic and more relaxed
+* busy and hectic lifestyles are detrimental to the preparation of healthy and nutritious lunchboxes and this can lead to feelings of guilt as well as poor eating habits in the long-term
+* Most students eat the same lunch everyday, with little variety or diversity
+* High school students are interested in potentially eating healthier but don’t want to compromise on taste and feel lazy to make a conscious effort and not sure anything about what healthy eating is 
+* Having both parents and children work together to eat healthier lunches is more encouraging
+* Parents themselves are eating poorly
+* Parents want to teach their kids about healthy food but they don’t have time and do not know themselves much about nutrition
+* Convenience is key for parents
+* Students are aware of importance of eating healthy food but find it hard to make healthy food choices and often are confused and rushing out the door
+* Students also feel embarrassed and want to feel cool amongst their friends who may laugh at their food
+* Students are keen to take charge of their own lunches and play a role in making lunch decisions
+* Parents are keen for children to help out and take a more active role in packing lunches, reducing parental stress for meal planning
+* raising awareness through healthy eating education and meal planning can contribute to positive healthy eating outcomes for families
+* involving parents as part of the process alongside their children is effective in fostering positive behaviour change through the creation of healthy role-models
+
+### Affinity Diagram
+**image**
+
 ## Initial Design Concept Requirements 
+The following initial design requirements were generated from user research findings:
+
+1. Within-family social collaboration
+2. Involving both parents and their high school children together through the healthy lunchbox planning process
+3. Simple meal planning with minimal user input to ensure clarity and engagement remains forefront
+4. Educational aspect to ensure effective habit change and support learning outcomes
+5. Element of gamification to maintain user engagement and appeal especially for high school students
+6. Clear progress and within-family progress comparisons to facilitate motivation between parents and their children
