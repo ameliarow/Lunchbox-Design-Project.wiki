@@ -3,7 +3,8 @@
 ## Summary
 The following methods of evaluation were ...
 
-**MIRO**
+**Miro**: https://miro.com/app/board/uXjVPYcZzNI=/ 
+**GitHub**: https://github.com/ameliarow/Lunchbox-Design-Project 
 
 ## Qualitative Interviews
 
