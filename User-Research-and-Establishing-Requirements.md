@@ -97,3 +97,4 @@ The following initial design requirements were generated from user research find
 4. Educational aspect to ensure effective habit change and support learning outcomes
 5. Element of gamification to maintain user engagement and appeal especially for high school students
 6. Clear progress and within-family progress comparisons to facilitate motivation between parents and their children
+7. Encourage users to eat healthier through shared meal planning and motivate users by involving family/friends
