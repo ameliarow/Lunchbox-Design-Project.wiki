@@ -45,8 +45,14 @@ Two lunchbox photo studies were completed - one being a Primary Photo Study with
 
 Findings showcased that most lunchboxes were innutritious and did not contain sufficient food items from each of the five recommended food groups. Only three out of 35 lunchboxes (primary study) had all five food groups and were rated as healthy. Approximately half the lunchboxes were rated as healthy and displayed healthy foods but did not contain enough balanced nutrients from each of the five food groups. This may be due to parents or children not having the right knowledge in terms of what combination of healthy foods to include in their lunchbox for the school day. Most lunchboxes had at least one packaged food item with a large majority containing “junk” foods - including packaged chips, biscuits and sweets. This may be due to students’ desire to have tastier packaged foods as well as parents finding it easier to add packaged items in during the busy morning period, where there is minimal time to prepare or plan the lunchbox. Most lunchboxes had a sandwich consisting of white bread and deli meat, most commonly, ham.
 
-
 ## User Observations
+Two key user observations were conducted with two families in a family-home setting to observe how parents and their children prepare lunches for the school and work day and to examine current perceptions of what it means to eat healthily. Observations consisting of examining a family (at least one working parent and one high school student child) were carried out on a weekday morning, just before the school and work day. 
+
+**User Observations Results**
+
+**Observation Images**
+
+Observations were useful in gaining direct and first-hand insight into the atmosphere of the lunchbox-packing environment, that of the Kitchen Bench during the weekday morning. Both observations showcased a _rushed_, _busy _and _hectic _ as well as somewhat _chaotic_ atmosphere, with parents and their children visibly stressed and busy to finish packing lunchboxes and getting ready to leave the house for the day. Constraints in time during the weekday morning was clearly identified and it was interesting to observe that both families left the lunchbox planning and packing process to the weekday morning, leaving minimal time for much thought to be placed into the actual contents of the lunchboxes and their associated degree of healthiness.
 
 ## User Survey
 
