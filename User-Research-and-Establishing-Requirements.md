@@ -21,16 +21,19 @@ The following methods of evaluation were identified and conducted in a simultane
 ## Qualitative Interviews
 Qualitative interviews were carried out in the initial phases of the project's user discovery process. These interviews were conducted with high school students, high school parents and teachers to evaluate current family eating habits and challenges, lunchbox behaviours and food choices as well as how parents and their children currently navigate as a family to plan and prepare lunches for the school and work day. 
 
-Interview findings were key in showcasing 
-
 **Qualitative Interview Protocol Attached:**
 
 **Qualitative Interview Results Attached:**
 
+Interview findings were key in showcasing user behaviours and current lunchbox habits. Most high school students showcased a desire to eat healthier however busy lifestyles were key barriers leading to rushed lunchbox packing during the school morning.
 
 ## Video Observations
+As part of secondary subdomain research, several video observations were carried out. These video observations were focussed on exploring the diverse issues surrounding school lunchbox preparation and student eating behaviours. This assisted with better understanding the problem and identifying potential areas for further exploration through subsequent user evaluations.
+
+**Video Observations Protocol and Findings Attached**
 
 ## School Lunchbox Photo Study
+
 
 ## User Observations
 
