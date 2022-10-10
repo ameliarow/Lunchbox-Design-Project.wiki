@@ -52,8 +52,15 @@ Two key user observations were conducted with two families in a family-home sett
 
 **Observation Images**
 
-Observations were useful in gaining direct and first-hand insight into the atmosphere of the lunchbox-packing environment, that of the Kitchen Bench during the weekday morning. Both observations showcased a _rushed_, _busy _and _hectic _ as well as somewhat _chaotic_ atmosphere, with parents and their children visibly stressed and busy to finish packing lunchboxes and getting ready to leave the house for the day. Constraints in time during the weekday morning was clearly identified and it was interesting to observe that both families left the lunchbox planning and packing process to the weekday morning, leaving minimal time for much thought to be placed into the actual contents of the lunchboxes and their associated degree of healthiness.
+Observations were useful in gaining direct and first-hand insight into the atmosphere of the lunchbox-packing environment, that of the Kitchen Bench during the weekday morning. Both observations showcased a _rushed_, _busy_ and _hectic_ as well as somewhat _chaotic_ atmosphere, with parents and their children visibly stressed and busy to finish packing lunchboxes and getting ready to leave the house for the day. Constraints in time during the weekday morning was clearly identified as a barrier to healthy eating behaviours and it was interesting to observe that both families left the lunchbox planning and packing process to the weekday morning, leaving minimal time for much thought to be placed into the actual contents of the lunchboxes and their associated degree of healthiness.
 
 ## User Survey
+An online survey was designed for high school students to complete in order to better understand school lunchboxes and healthy eating for high school students. The survey was crucial in obtaining new and interesting insights into the subdomain and problem space as well as potential pain points for high school students and barriers to healthy eating. This survey was created on Google Forms, with a combination of open and closed qualitative and quantitative questions utilised.
+
+**Online User Survey Link:**
+
+**User Survey Results:**
+
+With 14 high school student respondents, survey findings were extremely useful in generating important insights into the attitudes and behaviours of high school students. It was clearly identified that the majority of students possessed unhealthy eating habits, with over 57% of respondents describing their school friends' lunchboxes as unhealthy. Over 85% of respondents stated that they want to have healthier lunchboxes, with the main improvement suggested as adding more vegetables (71.4%), more protein (50%) and more fruit (42.9%). Most students' lunchbox contents had little variety and were relatively unhealthy, with white bread sandwiches, one piece of fruit and biscuits, candy and chips as common lunchbox components. Vegetables and dairy were common food components that students were lacking. Overall, the survey was extremely useful and helped showcase that students want to eat healthy but struggle with a lack of time. However, all students except one commented that meal planning their lunchboxes would be helpful in helping them to make healthier choices.
 
 ## Initial Design Concept Requirements 
