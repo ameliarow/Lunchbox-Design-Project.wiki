@@ -86,7 +86,7 @@ The following key findings were generated:
 * involving parents as part of the process alongside their children is effective in fostering positive behaviour change through the creation of healthy role-models
 
 ### Affinity Diagram
-**image**
+[[https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/lunchboxaffinitydiagram.jpg]]
 
 ## Initial Design Concept Requirements 
 The following initial design requirements were generated from user research findings:
