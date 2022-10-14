@@ -59,7 +59,7 @@ An online survey was designed for high school students to complete in order to b
 
 **Online User Survey Link:** https://forms.gle/L1U9pg34Yx72v6B57 
 
-**User Survey Results:**
+**User Survey Results:** [Survey Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/School%20Lunchboxes.csv)
 
 With 14 high school student respondents, survey findings were extremely useful in generating important insights into the attitudes and behaviours of high school students. It was clearly identified that the majority of students possessed unhealthy eating habits, with over 57% of respondents describing their school friends' lunchboxes as unhealthy. Over 85% of respondents stated that they want to have healthier lunchboxes, with the main improvement suggested as adding more vegetables (71.4%), more protein (50%) and more fruit (42.9%). Most students' lunchbox contents had little variety and were relatively unhealthy, with white bread sandwiches, one piece of fruit and biscuits, candy and chips as common lunchbox components. Vegetables and dairy were common food components that students were lacking. Overall, the survey was extremely useful and helped showcase that students want to eat healthy but struggle with a lack of time. However, all students except one commented that meal planning their lunchboxes would be helpful in helping them to make healthier choices.
 
