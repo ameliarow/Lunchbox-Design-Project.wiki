@@ -28,12 +28,12 @@ _“Not healthy at all… Especially the older ones, they seem to find it cool t
 User research and analysis allowed for the creation of three detailed user personas, highlighting the key needs, frustrations and motivations of potential high school student and high school parent users. These personas were extremely useful in better understanding the intended target audience and aided in informing the concept design and advancing the overall design process to ensur euser needs and expectations remained forefront.
 
 ### High School Student Users
-<img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona1.png" width = 600>
+<img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona1.png" width = 800>
 
-<img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona2.png" width = 600>
+<img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona2.png" width = 800>
 
 ### Working Parent of High School Student User
-<img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona3.png" width = 600>
+<img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona3.png" width = 800>
 
 ## Storyboard
 
