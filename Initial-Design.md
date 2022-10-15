@@ -49,6 +49,8 @@ _"...usually it gets busy and I don’t know what to eat and I know healthy food
 
 _"Weekday lunches are quite rushed and difficult to prepare as I work full time..."_
 
+_"My mum works a few days a week and she has no time to pack her lunch so she usually eats my leftovers from my lunch and she gets some fruit from the fridge like cucumbers - whatever she sees she gets, like leftovers."_
+
 **Target User Thoughts on a Potential Lunchbox Planning System and if it would be Helpful, Included:**
 
 _"Yeah definitely. Then it saves my mum lots of time and I can have different foods each day, not just my ham sandwich."_
