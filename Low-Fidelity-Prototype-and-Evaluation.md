@@ -28,13 +28,21 @@ In response to initial evaluation feedback, I worked on making the following cha
 * Calendar: more intuitive simple design with dates and rearrangement of healthy lunchbox ratings
 
 ## Refined Low-Fidelity Paper Prototype
-From this, a refined low-fidelity prototype was produced.
+From this, a refined low-fidelity prototype was produced to better capture the design and organisation of the lunchbox builder and shared planner.
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/lowfi.png" width = "800">
 
-## Low-Fidelity Prototype Evaluation with Users
 
-### Low-Fi Testing Protocol
+[Link to Low-Fidelity Interactive Prototype](https://www.figma.com/file/9pOmi863bLokd3F5ZaQNWC/Lunchbox-Project-LowFi)
+
+
+## Low-Fidelity Prototype Evaluation with Users
+A low-fidelity prototype evaluation was conducted with target users using the above prototype link. This evaluation aimed to evaluate the interactivity, functionality and overall user experience of the low-fidelity lunchbox planning system prototype. Feedback was obtained from target users regarding overall application design, UI, interaction flow and appeal.
+
+**Low-Fi Testing Protocol:** [Testing Protocol](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/Low-Fi%20Testing%20Protocol.pdf)
+
+**Low-Fi Testing Results:** [Testing Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/Low-Fidelity%20Prototype%20Evaluation%20Results.pdf)
+
 
 ### Changes Made in Response to Feedback
 
