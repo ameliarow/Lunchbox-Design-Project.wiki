@@ -63,3 +63,4 @@ In response to feedback, I worked on making the following changes to the low-fid
 
 **Updated Paper Prototype Wireframes**
 Following the above evaluation and respective changes, I worked on refining the previous paper prototype and created the following wireframes:
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/updatedwireframe.png" width = "850">
