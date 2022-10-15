@@ -30,7 +30,7 @@ In response to initial evaluation feedback, I worked on making the following cha
 ## Refined Low-Fidelity Paper Prototype
 From this, a refined low-fidelity prototype was produced.
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/lowfi.png" width = "200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/lowfi.png" width = "800">
 
 ## Low-Fidelity Prototype Evaluation with Users
 
