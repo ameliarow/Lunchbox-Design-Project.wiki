@@ -13,8 +13,8 @@ The evaluations I conducted were useful in informing my next design steps. Users
 
 This initial experience prototype session was conducted with one high school parent and one high school student. Users were provided with a physical lunchbox builder prototype, consisting of a lunchbox with a section for each food category as well as some labels for each food category (Protein, Dairy, Vegetables, Fruits, Grains) and supplied food examples for each food group. Users were asked to explore the current lunchbox builder by building two example lunchboxes and then take part in a category-renaming exercise. This involved users being asked to come up with 5 realistic category names that they associate with their lunchbox. 
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/prototypeeval.jpeg" width = "200">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/building1.png" width = "200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/prototypeeval.png" width = "200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/building1.jpeg" width = "200">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/building2.png" width = "200">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/naming1.png" width = "200">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/naming2.png" width = "200">
