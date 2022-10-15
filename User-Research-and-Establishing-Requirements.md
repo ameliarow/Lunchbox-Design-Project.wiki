@@ -68,10 +68,11 @@ From the user research findings, an affinity diagram was created and continually
 
 The following key findings were generated:
 * Parents struggling to pack healthy lunch boxes due to lack of time, knowledge and overwhelm, leading to increased rates of unhealthy eating habits observant in unhealthy packed lunches
-* parents are also struggling to pack healthy lunches for themselves during their work day
+* Parents are also struggling to pack healthy lunches for themselves during their work day
 * Current school and work lunchboxes lack the five food groups, especially vegetable and dairy food groups and are extremely unhealthy (particularly school lunchboxes)
+* High school students bring the _"same lunch every day"_ and are bored of the same foods
 * Most families do not have an organised plan when it comes to lunchbox planning but would be interested in following a plan if it makes their mornings less hectic and more relaxed
-* busy and hectic lifestyles are detrimental to the preparation of healthy and nutritious lunchboxes and this can lead to feelings of guilt as well as poor eating habits in the long-term
+* Busy and hectic lifestyles are detrimental to the preparation of healthy and nutritious lunchboxes and this can lead to feelings of guilt as well as poor eating habits in the long-term
 * Most students eat the same lunch everyday, with little variety or diversity
 * High school students are interested in potentially eating healthier but don’t want to compromise on taste and feel lazy to make a conscious effort and not sure anything about what healthy eating is 
 * Having both parents and children work together to eat healthier lunches is more encouraging
@@ -80,13 +81,17 @@ The following key findings were generated:
 * Convenience is key for parents
 * Students are aware of importance of eating healthy food but find it hard to make healthy food choices and often are confused and rushing out the door
 * Students also feel embarrassed and want to feel cool amongst their friends who may laugh at their food
-* Students are keen to take charge of their own lunches and play a role in making lunch decisions
+* Students are keen to take charge of their own lunches and play a role in making lunch decisions: _"I want to eat healthier, it's cool to eat healthy"_
 * Parents are keen for children to help out and take a more active role in packing lunches, reducing parental stress for meal planning
-* raising awareness through healthy eating education and meal planning can contribute to positive healthy eating outcomes for families
-* involving parents as part of the process alongside their children is effective in fostering positive behaviour change through the creation of healthy role-models
+* Raising awareness through healthy eating education and meal planning can contribute to positive healthy eating outcomes for families
+* Involving parents as part of the process alongside their children is effective in fostering positive behaviour change through the creation of healthy role-models
+* _Convenience_, _collective effort_ and _planning_ would motivate parents to have healthier lunchboxes: _"if there was a plan and if the kids got involved"_
+* _Social influence_, _parental encouragement_, _fun_ and _wellbeing_ would motivate students to have healthier lunchboxes
+* Current systems, including healthy eating guides, recipes and nutrition apps, lack family collaboration and therefore effective motivation
 
 ### Affinity Diagram
 [[https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/lunchboxaffinitydiagram.jpg]]
+
 
 ## Initial Design Concept Requirements 
 The following initial design requirements were generated from user research findings:
