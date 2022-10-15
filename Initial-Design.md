@@ -6,7 +6,7 @@ A critical aspect of this project and design concept was establishing, understan
 
 Characteristics of this target group include parents and guardians who have busy working schedules, find it difficult to prepare healthy weekday lunches for themselves and their children and are time-poor, as well as their high school-aged children who possess poor eating habits and struggle choosing healthy food options. This target group was chosen as the family unit is key in promoting either healthy or unhealthy eating habits and it is within the family environment where children develop long-term eating behaviours that can last a lifetime. Moreover, high school-aged children are at an older age where they are starting to develop their own habits and take responsibility for their own health and lifestyle choices. They may also be more susceptible to unhealthy eating habits and thus require more encouragement to choose healthier food and lunch items to support their academic progress and overall wellbeing at school. However, from user research findings, both students and their parents are becoming aware of their unhealthy, undiverse eating habits and are keen to adopt healthier lunchbox habits. They are also motivated to start making healthier choices if they feel supported and have convenient solutions at hand. Therefore, the focus for this design concept includes assisting both high school students and their busy, working parents to adopt healthier eating habits by planning healthier school and work lunches for the week.
 
-**Interview findings showcased key target user habits and characteristics: **
+**Interview findings showcased key target user habits and characteristics:**
 
 _"I’m so busy all the time, life is so busy, that it just gets so hard to pack my son’s lunchbox with any thought to it - so often I grab whatever’s most convenient and most of the time that turns out to be packaged and unhealthy snacks and I just feel so bad but the sad truth is I’m probably not eating any better either for my work lunch packs. There’s no time in the morning to think what’s healthy. It’s just pack and go and everyone out the door."_
 
@@ -23,6 +23,9 @@ _"I’m becoming aware we are eating unhealthy but I don’t know where to start
 _“...family has a great impact on what they [students] eat. So if they see their parents or caregivers having a healthy diet, they're the role models for the kids”_
 
 _“Not healthy at all… Especially the older ones, they seem to find it cool to have those snacks... It’s impacting their behaviour… and it’s causing kids to learn unhealthy habits. More awareness needs to be raised”._
+
+## User Personas
+User research and analysis allowed for the creation of three detailed user personas, highlighting the key needs, frustrations and motivations of potential high school student and high school parent users. These personas were extremely useful in better understanding the intended target audience and aided in informing the concept design and advancing the overall design process to ensur euser needs and expectations remained forefront.
 
 
 
