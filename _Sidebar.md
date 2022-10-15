@@ -7,6 +7,6 @@
 3. [[Initial Design]]
 4. [[Low-Fidelity Prototype and Evaluation]]
 5. [[Medium-Fidelity Prototype and Evaluation]]
-6. [[Experience Prototyping]]
+6. [[Family Lunchbox System Experience Prototyping]]
 7. [[High-Fidelity Prototype and Evaluation]]
 8. [[Future Considerations and References]]
