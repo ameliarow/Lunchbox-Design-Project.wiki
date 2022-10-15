@@ -41,10 +41,9 @@ A user storyboard was created to highlight and illustrate an example family enga
 <img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/storyboard.png" width = 810>
 
 ## Initial Features and Design
-From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to plan and pack healthy school and work lunches.
+From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that directly supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to plan and pack healthy school and work lunches throughout the week.
 
-
-Target User Thoughts on a Potential Lunchbox Planning System and if it would be Helpful, Included:
+**Target User Thoughts on a Potential Lunchbox Planning System and if it would be Helpful, Included:**
 
 _"Yeah definitely. Then it saves my mum lots of time and I can have different foods each day, not just my ham sandwich."_
 
