@@ -4,7 +4,7 @@ From user discovery, research and initial design requirements, initial design wo
 ## High School Families
 A critical aspect of this project and design concept was establishing, understanding and engaging with the intended target audience. This project's target group is high school families, consisting of high school students between the grades of Year 7 and Year 12, alongside their working parents, carers and/or guardians. This family-centric target group has diverse needs, goals, behaviours and desires and embodies a busy and full-time work/school lifestyle. 
 
-Characteristics of this target group include parents and guardians who have busy working schedules, find it difficult to prepare healthy weekday lunches for themselves and their children and are time-poor, as well as their high school-aged children who possess poor eating habits and struggle choosing healthy food options. This target group was chosen as the family unit is key in promoting either healthy or unhealthy eating habits and it is within the family environment where children develop long-term eating behaviours that can last a lifetime. Moreover, high school-aged children are at an older age where they are starting to develop their own habits and take responsibility for their own health and lifestyle choices. They may also be more susceptible to unhealthy eating habits and thus require more encouragement to choose healthier food and lunch items to support their academic progress and overall wellbeing at school. Therefore, the focus for this design concept includes assisting both high school students and their busy, working parents to adopt healthier eating habits by planning healthier school and work lunches for the week.
+Characteristics of this target group include parents and guardians who have busy working schedules, find it difficult to prepare healthy weekday lunches for themselves and their children and are time-poor, as well as their high school-aged children who possess poor eating habits and struggle choosing healthy food options. This target group was chosen as the family unit is key in promoting either healthy or unhealthy eating habits and it is within the family environment where children develop long-term eating behaviours that can last a lifetime. Moreover, high school-aged children are at an older age where they are starting to develop their own habits and take responsibility for their own health and lifestyle choices. They may also be more susceptible to unhealthy eating habits and thus require more encouragement to choose healthier food and lunch items to support their academic progress and overall wellbeing at school. However, from user research findings, both students and their parents are becoming aware of their unhealthy, undiverse eating habits and are keen to adopt healthier lunchbox habits. They are also motivated to start making healthier choices if they feel supported and have convenient solutions at hand. Therefore, the focus for this design concept includes assisting both high school students and their busy, working parents to adopt healthier eating habits by planning healthier school and work lunches for the week.
 
 Interview findings showcased key target user habits and characteristics: 
 
@@ -12,7 +12,13 @@ _"I’m so busy all the time, life is so busy, that it just gets so hard to pack
 
 _"I grab unhealthy food all the time, especially snacks. My lunchbox isn’t the most healthy."_
 
-_" I’m sick of eating the same sandwich every day. It’s pretty boring."_
+_"My friends eat a lot of unhealthy food, like chocolate, pikelets, candy and sandwiches and a lot from the tuckshop. Especially garlic bread and chocolates."_
+
+_"I’m sick of eating the same sandwich every day. It’s pretty boring."_
+
+_"I don’t know what healthy eating even is..."_
+
+_"I’m becoming aware we are eating unhealthy but I don’t know where to start."_
 
 _“...family has a great impact on what they [students] eat. So if they see their parents or caregivers having a healthy diet, they're the role models for the kids”_
 
@@ -23,5 +29,17 @@ _“Not healthy at all… Especially the older ones, they seem to find it cool t
 ## Storyboard
 
 ## Initial Features and Design
+
+Target User Thoughts on a Potential Lunchbox Planning System:
+_"Do you think it would be helpful to meal plan everyone’s lunchboxes for the upcoming week?
+Yeah definitely. Then it saves my mum lots of time and I can have different foods each day, not just my ham sandwich."_
+
+_"It would motivate me. I want to eat healthier so I can be strong."_
+
+_"Definitely if we had some system we could use that was quick and easy to use I would really think that would be great as I really do want to eat healthier as a family."_
+
+_"Yeah that sounds quite fun actually to see what the kids are packing and compare it to what I’m eating that would probably motivate each of us we could even get into a competition with each other and encourage each other I think that would be great and we could talk about it as a family so I think that's a great motivator."_
+
+_"I think it’ll probably be good cause my mum’s so busy she won’t have to stress as much. We might actually eat healthier if it was planned."_
 
 ## Social and Mobile Theory
