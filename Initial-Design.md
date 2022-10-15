@@ -65,8 +65,7 @@ _"Yeah that sounds quite fun actually to see what the kids are packing and compa
 
 _"I think it’ll probably be good cause my mum’s so busy she won’t have to stress as much. We might actually eat healthier if it was planned."_
 
-
-**Features:**
+### Initial Concept Features
 * Shared collective weekly lunchbox planner
 * Shared “weekly lunchbox calendar” showcasing each family member’s lunchboxes for the coming week
 * Users are reminded every Sunday night to make their lunchbox plan
@@ -82,6 +81,7 @@ _"I think it’ll probably be good cause my mum’s so busy she won’t have to 
 * Meal planning notifications
 * Users are notified to complete their lunchbox plan at the start of every week
 
+### Ideation and Concept Design Sketches
 
 
 ## Social and Mobile Theory
