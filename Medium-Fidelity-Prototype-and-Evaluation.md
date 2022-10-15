@@ -39,4 +39,14 @@ _"I like to see my friends because it's fun and then if my friends are on it and
 
 _"...it would motivate me to eat more healthy food."_
 
-### Changes Made
+### Prototype Changes Made
+In response to feedback, I worked on making the following changes to the medium-fidelity prototype:
+* Leaderboard feature introduced - tying in family and beyond leaderboards to include other high school families 
+* Family progress updated to better reflect simple interface and showcase useful progress breakdown including weekly goals and food group scores
+* Removal of "family feedback" chat in family progress, which was instead moved to the new "Community" page, with a feedback chat for all families (not just the one family)
+* Bigger lunchboxes displayed in the shared weekly lunchbox calendar as users could not see clearly the icons	
+* Headings and titles were added throughout the application to describe scores and features more clearly
+* Title added for healthiness rating and user name displayed on Home
+* User wanted to see words on footer, these were added
+
+
