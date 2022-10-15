@@ -96,3 +96,18 @@ The following initial design sketches were produced from ideation and brainstorm
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/contextsketch.png" width = "800">
 
 ## Social and Mobile Theory
+
+### Social
+
+Communication: encourages each family member (user) to see their individual progress and the progress of each other through
+Collaboration: each family member (user) must co-create their week’s lunchbox plan by building a lunchbox plan for each day of the week. - kitchen bench brings family together in environment to facilitate collaboration through lunchbox organisation, understanding and planning of the meals in the application - specifically creating cycle of collaboration throughout the week as family members pack lunchboxes in  mornings (users commented will work together)
+Awareness: collaborative lunchbox planning “calendar” displays each family member’s lunchbox plan for the week and healthiness ratings for each family member raise awareness within the family regarding how healthy everyone is eating.
+Activity Traces + Visibility: notification to meal plan each week alongside healthy eating progress (healthiness ratings and progress breakdown visible to all family members)
+Mutual Learning: user’s can learn off one another by seeing what other family member’s are packing in their lunchboxes and learning what is healthy (through the healthiness ratings) and “borrowing” these items for their own plan. Favourites for each person can also be seen and users can learn each other's favourite items.
+Interaction: the family comes together at the kitchen bench to plan their meals and then consequently pack their lunchbox each morning during the week by following the plan
+
+### Mobile
+Location-specific: the lunchbox planning system follows a fixed location-specific approach for the kitchen bench. The device will be located on the kitchen bench in the household - this is where the family will come together to plan their weekly lunchboxes and then pack their lunchboxes for each day. An optional mobile application will be used by each individual family member and this is utilised anywhere.
+Context-specific: the system is designed to be used within the family in a family household.
+Form: the system comprises a web-based tablet application on a tablet device on the kitchen bench (with option mobile application).
+Private: the system is designed for private use within the family household.
