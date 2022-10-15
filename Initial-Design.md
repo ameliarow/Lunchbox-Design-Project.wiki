@@ -36,6 +36,8 @@ User research and analysis allowed for the creation of three detailed user perso
 <img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona3.png" width = 700>
 
 ## Storyboard
+A user storyboard was created to highlight and illustrate an example family engaging with and utilising the proposed design concept.
+
 
 ## Initial Features and Design
 
