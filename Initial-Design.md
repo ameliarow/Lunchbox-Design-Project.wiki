@@ -41,10 +41,12 @@ A user storyboard was created to highlight and illustrate an example family enga
 <img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/storyboard.png" width = 810>
 
 ## Initial Features and Design
+From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to plan and pack healthy school and work lunches.
 
-Target User Thoughts on a Potential Lunchbox Planning System:
-_"Do you think it would be helpful to meal plan everyone’s lunchboxes for the upcoming week?
-Yeah definitely. Then it saves my mum lots of time and I can have different foods each day, not just my ham sandwich."_
+
+Target User Thoughts on a Potential Lunchbox Planning System and if it would be Helpful, Included:
+
+_"Yeah definitely. Then it saves my mum lots of time and I can have different foods each day, not just my ham sandwich."_
 
 _"It would motivate me. I want to eat healthier so I can be strong."_
 
@@ -53,5 +55,24 @@ _"Definitely if we had some system we could use that was quick and easy to use I
 _"Yeah that sounds quite fun actually to see what the kids are packing and compare it to what I’m eating that would probably motivate each of us we could even get into a competition with each other and encourage each other I think that would be great and we could talk about it as a family so I think that's a great motivator."_
 
 _"I think it’ll probably be good cause my mum’s so busy she won’t have to stress as much. We might actually eat healthier if it was planned."_
+
+
+**Features:**
+* Shared collective weekly lunchbox planner
+* Shared “weekly lunchbox calendar” showcasing each family member’s lunchboxes for the coming week
+* Users are reminded every Sunday night to make their lunchbox plan
+* Users can tap each day of the coming week and enter the lunchbox builder
+* Lunchbox builder with food group guides
+* Simple and clear lunchbox builder where users are guided to plan their lunchbox for each day of the coming week
+* Key food group categories are displayed
+* Users tap each category in the “lunchbox” and are shown a selection of recommended foods to add from that category
+* Users can “add” food items that are not recommended
+* When users are happy with their lunchbox, they continue until Friday’s plan
+* Healthy progress/rating comparisons
+* For each family member, healthiness ratings are showcased, showing a simple rating for how healthy their week’s lunchboxes are
+* Meal planning notifications
+* Users are notified to complete their lunchbox plan at the start of every week
+
+
 
 ## Social and Mobile Theory
