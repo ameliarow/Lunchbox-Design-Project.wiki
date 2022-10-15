@@ -41,7 +41,7 @@ A user storyboard was created to highlight and illustrate an example family enga
 <img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/storyboard.png" width = 810>
 
 ## Initial Features and Design
-From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that directly supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to collectively plan and pack healthy school and work lunches throughout the week.
+From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that directly supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to collectively plan and pack healthy school and work lunches throughout the week. The kitchen bench was chosen as the location of the device due to its effective centrality in the family-home. The kitchen bench is where the lunchbox packing happens every weekday morning and it is the kitchen bench area where both parents and children regularly pass by and access each day.
 
 **Target User Struggles in terms of Healthy Lunchbox Packing:**
 
@@ -89,6 +89,7 @@ _"I think it’ll probably be good cause my mum’s so busy she won’t have to 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch3.jpeg" width = "400">
 
 ### Initial Design Sketches
+The following initial design sketches were produced from ideation and brainstorming. 
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialdesign.jpeg" width = "800">
 
