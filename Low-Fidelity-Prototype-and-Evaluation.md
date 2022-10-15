@@ -43,7 +43,23 @@ A low-fidelity prototype evaluation was conducted with target users using the ab
 
 **Low-Fi Testing Results:** [Testing Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/Low-Fidelity%20Prototype%20Evaluation%20Results.pdf)
 
+From the low-fidelity prototype evaluations, several key insights and feedback were obtained. Users generally liked the concept of the family lunchbox planner and found the application relatively-simple and clear to understand. However, users commented on the lack of features within the application and suggested to increase the system's social aspect by enhancing the learn feature and potentially introducing a new feature to showcase the "healthy eating" progress of the family as they plan their lunchboxes. Users liked the lunchbox builder and shared calendar pages but found the learn feature to be relatively basic in its functionality and practicality. Users particularly appreciated the healthiness ratings on the calendar page but wanted to see a further breakdown of user progress. They also wanted to see more of an educational aspect to the system, potentially learning more about different foods or receiving recommendations. One user also suggested to consider making the application more fun, _"Maybe add a bit more of a game element to it - like the rating could have a leaderboard challenge they could work towards"_. Overall, users were mostly positive towards the system and suggested several useful features to consider for the next iteration.
+
+_“It would be cool to see how everyone is going with their lunchbox picks.”_
+
+_“the rating could have a leaderboard”_
+
+_“Maybe a feature to type messages of encouragement etc to each other.”_
+
+_“I didn’t see much social collaboration.”_
+
+_“More family collaboration is needed and getting more insight into what others are eating.”_
 
 ### Changes Made in Response to Feedback
+In response to feedback, I worked on making the following changes to the low-fidelity prototype:
+* Introduction of a new feature, Family Progress, showcasing a breakdown of each family member's healthy lunchbox progress, which was commented as a missing feature
+* Learn was basic, therefore it was updated to include a progress status bar and rearranged to better showcase the five food groups, each with lunchbox recommendations the family could consider and favourite (versus all in one)	
+* To make the system more social, communication was introduced within the new Family Progress feature, where families can give each other feedback on each others' progress
 
 **Updated Paper Prototype Wireframes**
+Following the above evaluation and respective changes, I worked on refining the previous paper prototype and created the following wireframes:
