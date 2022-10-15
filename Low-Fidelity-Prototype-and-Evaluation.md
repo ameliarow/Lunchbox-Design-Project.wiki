@@ -28,6 +28,7 @@ In response to initial evaluation feedback, I worked on making the following cha
 * Calendar: more intuitive simple design with dates and rearrangement of healthy lunchbox ratings
 
 ## Refined Low-Fidelity Paper Prototype
+From this, a refined low-fidelity prototype was produced.
 
 ## Low-Fidelity Prototype Evaluation with Users
 
