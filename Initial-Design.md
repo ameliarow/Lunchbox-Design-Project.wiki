@@ -82,15 +82,15 @@ _"I think it’ll probably be good cause my mum’s so busy she won’t have to 
 * Users are notified to complete their lunchbox plan at the start of every week
 
 ### Ideation Sketches
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch1.png" width = "400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch1.jpeg" width = "400">
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch2.png" width = "400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch2.jpeg" width = "400">
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch3.png" width = "400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialsketch3.jpeg" width = "400">
 
 ### Initial Design Sketches
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialdesign.png" width = "800">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialdesign.jpeg" width = "800">
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/contextsketch.png" width = "800">
 
