@@ -1,1 +1,1 @@
-Welcome to the Lunchbox-Design-Project wiki Process Documentation!
+Welcome to Amelia's Lunchbox-Design-Project wiki Process Documentation! 
