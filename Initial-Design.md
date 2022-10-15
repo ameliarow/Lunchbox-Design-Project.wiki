@@ -41,7 +41,13 @@ A user storyboard was created to highlight and illustrate an example family enga
 <img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/storyboard.png" width = 810>
 
 ## Initial Features and Design
-From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that directly supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to plan and pack healthy school and work lunches throughout the week.
+From user studies, domain research and ideation, the following initial concept design was ideated and produced. This design concept involves a family lunchbox planning system that directly supports and encourages high school families to plan their weekly lunchboxes, choose healthier lunchbox food options and work to develop healthy long-term lunchbox eating habits. This lunchbox planning system consists of an interactive tablet-like device customised for the kitchen bench, that supports the entire family to collectively plan and pack healthy school and work lunches throughout the week.
+
+**Target User Struggles in terms of Healthy Lunchbox Packing:**
+
+_"...usually it gets busy and I don’t know what to eat and I know healthy food but I don’t know what else to eat other than vegetables."_
+
+_"Weekday lunches are quite rushed and difficult to prepare as I work full time..."_
 
 **Target User Thoughts on a Potential Lunchbox Planning System and if it would be Helpful, Included:**
 
@@ -50,6 +56,8 @@ _"Yeah definitely. Then it saves my mum lots of time and I can have different fo
 _"It would motivate me. I want to eat healthier so I can be strong."_
 
 _"Definitely if we had some system we could use that was quick and easy to use I would really think that would be great as I really do want to eat healthier as a family."_
+
+_"If there was a plan and if the kids got involved in trying to eat healthier. The kids just want to grab things that are ready. It’s just not fun enough. I suppose if we did it as a family that would encourage them."_
 
 _"Yeah that sounds quite fun actually to see what the kids are packing and compare it to what I’m eating that would probably motivate each of us we could even get into a competition with each other and encourage each other I think that would be great and we could talk about it as a family so I think that's a great motivator."_
 
