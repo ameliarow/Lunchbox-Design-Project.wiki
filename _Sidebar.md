@@ -1,6 +1,6 @@
 ### Process Documentation
 
-_[[Design Process Overview]]_
+**_[[Design Process Overview]]_**
 
 1. [[Domain Research]]
 2. [[User Research and Establishing Requirements]]
