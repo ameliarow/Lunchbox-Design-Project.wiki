@@ -6,5 +6,9 @@
 
 ## Interactivity Prototyping
 
+Revised Experience Prototyping Evaluation
+Leaderboard Connections
+Social Feedback Communication
+
 
 
