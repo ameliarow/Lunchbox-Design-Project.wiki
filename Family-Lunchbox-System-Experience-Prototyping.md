@@ -64,9 +64,9 @@ This task will involve testing the shared lunchbox plan feature in the context s
 
 ### Outcomes, Results and Findings
 **Family A:**
+
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a1.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a2.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a3.png" height="300">
 
 ## Experience Prototype 4: Family Progress and Healthy Rating Leaderboard
 The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
@@ -80,8 +80,10 @@ This task will involve testing the feature of socially-sharing each family membe
 
 ### Outcomes, Results and Findings
 **Family A:**
+
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4ai.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a2.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a3.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a3.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a5.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a6.png" height="300">
