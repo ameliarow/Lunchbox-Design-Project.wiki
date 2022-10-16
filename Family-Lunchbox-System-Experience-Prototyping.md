@@ -107,7 +107,14 @@ This task will involve testing the shared lunchbox plan feature in the context s
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a2.png" height="300">
 
 Experience prototyping results and feedback were useful in better understanding the effectiveness of the shared weekly lunchbox plan in process in motivating families to make healthy lunchbox choices through increased family awareness and visibility of what each family member is having for lunch. Key results and findings included:
-
+* Users enjoyed having a plan of lunchboxes to follow for the two days
+* Users especially liked not having to stress or worry the night before about what they would be taking to school/work
+* It was "fun" for the family to see what each other had planned 
+* Users suggested making the plan itself a little clearer with better headings and more realistic naming
+* There was a lot of text on the calendar but for the most part, users liked the style
+* Users commented that they were able to talk more about lunchboxes an dhealthy eating as a family by seeing the stand on display
+* However, the stand was quite big and a little difficult given the bench size of the kitchen for some users
+* The plan was mostly followed by users, however, families did not completely follow the plan due to hectic lifestyles and the start of a new school term
 
 ## Experience Prototype 4: Family Progress and Healthy Rating Leaderboard
 The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
@@ -132,6 +139,11 @@ This task will involve testing the feature of socially-sharing each family membe
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a6.png" height="300">
 
 Experience prototyping results and feedback were useful in better understanding if seeing a breakdown of each family member's progress as well as a leaderboard of the ranking of each member's lunchbox healthiness, is effective in motivating the family to continue to stick to healthy lunchbox habits. Key results and findings included:
+* Users "really liked" the leaderboard. They commented how it was fun to see everyone's star ratings and over the two days, this sparked conversation and competition amongst the family to want to "beat each other" in the next stage.
+* Users leant more towards the leaderboard compared to the family progress breakdowns, which users found to be a little overcomplicated and hard to read and understand
+* The leaderboard helped users as a family to be aware of the healthiness of each family member and want to encourage and motivate each other to make healthier choices next time.
+* For the most part, families found the leaderboard effective and the general trend showcased that after the first 2-day trial, most family members strived to create healthier lunchbox plans and this caused most family members to increase in their healthiness star ratings, although only by a very slight amount in some. Family members who had initially poorer star ratings, such as from potato chips or chocolate milk, tried to swap these unhealthy items out for slightly healthier options, such as popcorn and yoghurt snacks.
+* As this was conducted in parallel to the medium-fidelity prototype evaluations, users further suggested to include other friends or families on the leaderboard as this would make it even more relatable and connected with others - and therefore much more motivating for everyone, especially for families who may only have 3 members, making the leaderboard quite small and not as competitive.
 
 ## Changes Made
 
