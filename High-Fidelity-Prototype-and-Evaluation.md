@@ -2,11 +2,25 @@
 Following medium-fidelity prototype and experience prototype evaluations, I worked on refining the prototype to create an updated high-fidelity prototype, for the newly named _Lunchbox Thyme_ system. The high-fidelity prototype consists of a highly-refined _Figma_ interactive prototype as well as an interactive experience prototype evaluation experience that was tested with two target families over a 3-day trial period. This process of prototyping and meaningful evaluation was found to be most conducive to the design, development and evaluation of effective social and mobile features within the proposed family lunchbox planning system and aided in producing a suite of evaluated concept insights that will meaningfully inform the build of the future _Lunchbox Thyme_ product.
 
 ## High-Fidelity Prototype
-Refined from testing results 
-Changes from experience prototyping
-Updated social/mobile features → lunchbox community
-Future work considerations (mobile app, swaps)
+The following high-fidelity prototype was designed on _Figma_ in response to feedback gained from previous evaluations. This prototype included updated social and mobile features (Lunchbox Community).
 
+**PROTOTYPE IMAGE**
+
+### Lunchbox Thyme Features
+The following key features are included in the _Lunchbox Thyme_ Prototype:
+
+**Home**
+The home page is the main page that is displayed when the device is on the kitchen bench. It allows families to plan their lunchboxes (when it is time to plan) as well as view their weekly lunchbox plan, with each family member's five lunchboxes of the week clearly displayed in a calendar-like format. Once everyone has planned there lunchboxes, everyone's lunchboxes are displayed in a visual format (key lunchbox item icons) for easy viewing when it comes to lunchbox packing in the weekday mornings. Each person's lunchbox can also be viewed in greater detail, and edited, by pressing the specific day and lunchbox and navigating to the lunchbox builder page. 
+
+The home page also displays an important aspect of the system, that of the _Healthiness Ratings_. This displays the lunchbox healthiness ratings for each family member, or in other words, how healthy (out of 5 stars), each family member's lunchboxes are for the current week. 
+
+Within the home page, is the _Lunchbox Builder_. When it is time to plan the family's lunchboxes for the upcoming week, a notification will appear encouraging each family member to co-create their plan. Each member will tap their respective name and will be directed to the lunchbox builder. The lunchbox builder consists of a virtual lunchbox with five sections (one for each food group) for each day of the week. Users can tap each lunchbox category, such as _Snack_, and see a sidebar filled with healthy lunchbox choices. Users can also search for items that do not appear in the sidebar. Users can tap the items they want and they will automatically appear within the lunchbox. Several other features exist within the lunchbox builder, including a _Healthy Score_, showing the healthiness of the current lunchbox, as well as a _Reset_ button and _Family Favourites_. _Family Favourites_ allows users to see each others' lunchbox food and lunchbox combination favourites. Once the user has finished planning all five days of the week, they are directed back to the Home page and will see their lunchbox plan visualised on the calendar screen.
+
+**Learn**
+
+**Family Progress**
+
+**Lunchbox Community**
 
 ## High-Fidelity Prototype Evaluation
 
