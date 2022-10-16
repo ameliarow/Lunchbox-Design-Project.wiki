@@ -13,8 +13,8 @@ This task will involve testing the notifications feature of the app. The followi
 3. Users will need to respond "Yes" to the event once they have completed their lunchbox plan to show that they have finished it.
 4. Following this, users will be interviewed and asked how they found the notifications and if they were beneficial in helping them to complete their meal plan. Questions will also be asked regarding the timing, occurrence and display of reminders.
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family1.jpg" width="200">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family2.jpg" width="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family1.jpg" height="400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family2.jpg" height="400">
 
 ### Prototype 2: Lunchbox Builder
 The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
