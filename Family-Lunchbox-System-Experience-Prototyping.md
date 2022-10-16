@@ -145,10 +145,6 @@ Experience prototyping results and feedback were useful in better understanding 
 * For the most part, families found the leaderboard effective and the general trend showcased that after the first 2-day trial, most family members strived to create healthier lunchbox plans and this caused most family members to increase in their healthiness star ratings, although only by a very slight amount in some. Family members who had initially poorer star ratings, such as from potato chips or chocolate milk, tried to swap these unhealthy items out for slightly healthier options, such as popcorn and yoghurt snacks.
 * As this was conducted in parallel to the medium-fidelity prototype evaluations, users further suggested to include other friends or families on the leaderboard as this would make it even more relatable and connected with others - and therefore much more motivating for everyone, especially for families who may only have 3 members, making the leaderboard quite small and not as competitive.
 
-## Changes Made
+## Overall Experience Prototyping Outcomes
+Overall, the four experience prototype sessions were highly valuable and extremely useful in further justifying the proposed family lunchbox planning system as well as meaningfully and effectively evaluating key social and mobile aspects and functionality of the application in a creative, realistic and relevant environment. By engaging with two real-life high school families and integrating the prototypes within their real-life school/work week, I was able to gain valuable first-hand insights into each aspect of my design and learn how to make it more effective and refined in order to better represent and cater for my target group of high school families. I was also able to gain some very interesting insights and learn how families would use such a solution in future. These experience prototypes were as valuable, if not more, than the medium-fidelity prototype evaluations and the important design considerations gained will aid in further refinement in preparation for the upcoming high-fidelity refined prototype. Connecting with other families and friends in a practical, simple and social atmosphere was a common thread mentioned throughout both evaluations and this feature will be further examined through the next iteration.
 
-## Revised Experience Prototyping Evaluation
-
-### Leaderboard Connections
-
-### Social Feedback Communication
