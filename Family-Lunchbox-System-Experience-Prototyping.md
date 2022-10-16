@@ -25,6 +25,14 @@ This task will involve testing the notifications feature of the app. The followi
 
 [User Lunchbox Builder Sample Responses](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/lunchboxbuilderresponses.pdf)
 
+Experience prototyping results and feedback were useful in better understanding the role of social notifications for lunchbox planning. Key results and findings included:
+* Users found the reminder satisfactory and it effectively achieved it's purpose, with all 7 users from both families completing the lunchbox template and responding "Yes"
+* Users liked how the reminder was straightforward and that it would only come once a week
+* Users liked how the purpose of the reminder was shared and that it was not just targeting one person, everyone had a role in achieving it (sense of collaboration and cooperation)
+* Users prefer the lunchbox reminder to come during the day on a weekend day, this is more realistic and practical given the upcoming school week
+* Users found that it was useful to get a reminder on a task that they would otherwise not think of remembering (users only remember during the weekday), so in this way it was a "relief" to get it out the way and "ticked off"
+* The wording of the reminder was found to not be descriptive of the task and users suggested to make it more relevant of the purpose of the planning
+
 ## Experience Prototype 2: Lunchbox Builder
 The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
 
@@ -58,6 +66,12 @@ This task will be completed with two families and will be done in lieu of the lu
 
 ## Experience Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
 The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
+
+Experience prototyping results and feedback were useful in better understanding the effectiveness of the lunchbox builder and the lunchbox planning process in motivating families to make healthy lunchbox choices. Key results and findings included:
+* Users found the lunchbox builder to be easy and straightforward to use and they particularly liked how the options were laid out so they could pick and choose and they did not have to think too much about what to do
+* Having options laid out was found to be motivating
+* Users liked seeing favourites so they could try different foods and see what others like
+* Users liked the food groups but found it a little hard to add their own
 
 ### Protocol
 This task will involve testing the shared lunchbox plan feature in the context setting (kitchen bench). This will involve utilising the lunchbox plan data retrieved from the previous prototype to generate a weekly (in this case 2 day) lunchbox plan for each family. This will be displayed on a stand and will be given to each family to display on their kitchen bench for the 2-day trial period. During this period, users will be asked to follow through with the plan each morning as they come to pack their school and work lunches.
