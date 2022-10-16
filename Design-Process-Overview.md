@@ -1,16 +1,52 @@
-Conference poster & Promotional Material: link to this up front so we see it first;
+# Conference Poster & Promotional Material
 
-Link to the prototype, and instructions for how to deploy and use it, including any
-login credentials
+## Conference Poster
 
-Summary: what is the problem/opportunity space and how did you address it?
+## Promotional Material
 
-Process: how did you tackle this problem? Use images and extended captions to
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.
+### Brochure
 
-• Include a list of who did what in the project.
+### Features Guide
 
-• Aim for no more than 1,000 words plus images. References not included in count.
+### Social Media 
 
-Reference in any style, but be consistent
+### Kickstarter Video
+
+### Website
+
+# Link to Prototype
+
+instructions for how to deploy and use it, including any login credentials
+
+# Summary
+
+what is the problem/opportunity space and how did you address it?
+
+## Problem Space
+
+## Solution Space
+
+## Social and Mobile Theory
+
+# Process
+
+how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+
+
+## Domain Research, User Discovery + Establishing Requirements
+
+## Initial Design
+
+## Low-Fidelity Prototype + Evaluation
+
+## Medium-Fidelity Prototype + Evaluation
+
+## Family Experience Prototyping
+
+## High-Fidelity Proof-of-Concept Prototype + Evaluation
+
+# Group Dynamic
+
+Include a list of who did what in the project.
+
+# References
