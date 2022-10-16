@@ -8,7 +8,7 @@ The first experience prototype involved testing the lunchbox planning reminders 
 
 **Protocol:**
 This task will involve testing the notifications feature of the app. The following tasks will be carried out with users from the target group:
-1. Users will be given a printed template of the lunchbox builder for five days and will be required to complete it once they receive the meal planning notification.
+1. Users will be given a printed template of the lunchbox builder for five days and will be required to complete it once they receive the meal planning notification. [Link to Supplied Template](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/LunchboxPlanP1.png)
 2. Users will be notified when the lunchbox planning event is live.
 3. Users will receive a message the following day asking if they have completed their meal plan, and if so, to reply with “Y”.
 4. Following this, users will be interviewed and asked how they found the notifications and if they were beneficial in helping them to complete their meal plan. Questions will also be asked regarding the timing, occurrence and display of reminders.
