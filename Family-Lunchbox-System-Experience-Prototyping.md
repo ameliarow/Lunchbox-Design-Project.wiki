@@ -71,14 +71,23 @@ Favourites:
 
 **Family B:**
 
-## Experience Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
-The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
+Favourites:
+* Year 7: Green apple, mozzarella stick, chicken shapes
+* Year 9: LCM bar, popcorn, turkey roll
+* Mother B: Caesar salad, fried rice, tabbouleh
 
 Experience prototyping results and feedback were useful in better understanding the effectiveness of the lunchbox builder and the lunchbox planning process in motivating families to make healthy lunchbox choices. Key results and findings included:
 * Users found the lunchbox builder to be easy and straightforward to use and they particularly liked how the options were laid out so they could pick and choose and they did not have to think too much about what to do
-* Having options laid out was found to be motivating
+* Having options laid out was found to be motivating and convenient
 * Users liked seeing favourites so they could try different foods and see what others like
-* Users liked the food groups but found it a little hard to add their own
+* Users liked the food groups but found it a little hard to add their own items and wanted to see more options at once
+* The favourites "plate" was well-received and users suggested to consider adding entire lunchbox combinations to favourites, as some users have favourite lunchboxes that they want to re-use and save - this makes it easier and quicker when it comes to planning
+* Users enjoyed seeing different food selections for every lunchbox section
+* It was "quite fun" for users to build their lunchbox as it was well-set out and did not take a lot of thinking
+* It was a little overwhelming seeing all the categories out on different "plates" at once, and users only want to see one category at one time
+
+## Experience Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
+The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
 
 ### Protocol
 This task will involve testing the shared lunchbox plan feature in the context setting (kitchen bench). This will involve utilising the lunchbox plan data retrieved from the previous prototype to generate a weekly (in this case 2 day) lunchbox plan for each family. This will be displayed on a stand and will be given to each family to display on their kitchen bench for the 2-day trial period. During this period, users will be asked to follow through with the plan each morning as they come to pack their school and work lunches.
@@ -96,6 +105,9 @@ This task will involve testing the shared lunchbox plan feature in the context s
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a1.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a2.png" height="300">
+
+Experience prototyping results and feedback were useful in better understanding the effectiveness of the shared weekly lunchbox plan in process in motivating families to make healthy lunchbox choices through increased family awareness and visibility of what each family member is having for lunch. Key results and findings included:
+
 
 ## Experience Prototype 4: Family Progress and Healthy Rating Leaderboard
 The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
@@ -118,6 +130,8 @@ This task will involve testing the feature of socially-sharing each family membe
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a3.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a5.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a6.png" height="300">
+
+Experience prototyping results and feedback were useful in better understanding if seeing a breakdown of each family member's progress as well as a leaderboard of the ranking of each member's lunchbox healthiness, is effective in motivating the family to continue to stick to healthy lunchbox habits. Key results and findings included:
 
 ## Changes Made
 
