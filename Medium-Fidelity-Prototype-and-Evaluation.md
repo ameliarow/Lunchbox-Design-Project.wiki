@@ -17,12 +17,11 @@ A second round of user testing and evaluations was conducted with the medium-fid
 
 **Year 9 High School Student User Evaluating Prototype:**
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t1.png" width="250">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t2.png" width="250">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t3.png" width="250">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t4.png" width="250">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t5.png" width="250">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t6.png" width="250">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t1.png" height="250">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t2.png" height="250">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t3.png" height="250">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t4.png" height="250">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t5.png" height="250">
 
 From the medium-fidelity prototype evaluations, target users provided interesting and useful insights into how to effectively improve the current prototype. Firstly, users liked the general aesthetic and minimalistic style of the application and commented on its effectiveness in allowing for ease of use and preventing navigation confusion, _"...it's easy to understand"_. Some suggestions for further enhancing the application's clarity involved several UI changes. These design suggestions included refining the sizing of icons and headings, which users found a little difficult to read, as well as clarifying the meaning of several of the healthy food rating scores and food group progress percentages by adding titles and headings, which some users did not fully understand the meaning of. As well as this, two users commented that the footer was slightly confusing without subtitle headings. When asked about the effectiveness of a weekly lunchbox planning reminder to remind the family to plan their lunchboxes, users seemed open and liked the notification idea, as long as reminders _"are not too annoying"_ and _"if it's just a weekly thing then for sure that would be useful"_. Both parent and student users liked the 5-star healthiness ratings and found them easy and interesting to understand. Users liked the family-collaboration aspect of the application and commented on the effectiveness of the system in bringing the entire family together, _"I think we'd come together more to plan our lunches and even just talk about what it means to include the five food groups..."_
 
