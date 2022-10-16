@@ -1,36 +1,38 @@
 ## Summary
 Following medium-fidelity prototype and experience prototype evaluations, I worked on refining the prototype to create an updated high-fidelity prototype, for the newly named _Lunchbox Thyme_ system. The high-fidelity prototype consists of a highly-refined _Figma_ interactive prototype as well as an interactive experience prototype evaluation experience that was tested with two target families over a 3-day trial period. This process of prototyping and meaningful evaluation was found to be most conducive to the design, development and evaluation of effective social and mobile features within the proposed family lunchbox planning system and aided in producing a suite of evaluated concept insights that will meaningfully inform the build of the future _Lunchbox Thyme_ product.
 
-## High Fidelity Interactivity Prototyping and Social Family Evaluation
+## High Fidelity Interactivity Prototyping and Social Family Evaluation + Situated Interviews
 From experience prototyping results, families commented and suggested to see more people on the leaderboard as this would be even more motivating. This was also brought up by one user from the medium-fidelity evaluations. Thus, I worked on ideating and designing the following new feature: _Lunchbox Community_:
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunitysketch.png" width="600">
 
-As my concept involved a community leaderboard with data from many families, this was identified to need to be simulated regardless of the prototype development platform. Therefore, I spent time creatively planning an interactive final experience prototype that would best encapsulate the full suite of interactivity and features that are within my proposed lunchbox community leaderboard feature in order to most realistically evaluate this new social features with target users. 
+As my concept involved a community leaderboard with data from many families, this was identified to need to be simulated regardless of the prototype development platform. Therefore, I spent time creatively planning an interactive final experience prototype that would best encapsulate the full suite of interactivity and features that are within my proposed lunchbox community leaderboard feature in order to most realistically evaluate this new social features with target users. This prototype also included planning and conducting two situated interviews (one with each family) following the prototyping sessions, which are interviews conducted in the direct environment of the intended experience, that of the kitchen bench. Situated interviews are highly beneficial in better understanding user perceptions within the intended context as well as exploring _"how place and space matter for individual and collective"_ (Carpiano, 2009).
 
 This led me to creating a fifth and final experience prototype, which was created to meaningfully evaluate the interactivity and functionality of the system, given the limited constraints of the _Figma_ prototype. However, this method was evaluated to be most effective as it allowed for real-life evaluation over 3 days, something which a developed product would not allow as realistically. Therefore, this method was chosen, which allowed for more time to be spent evaluating with real families as opposed to developing a potentially user-unfriendly, but more functional, full system.
 
 This experience prototype aimed to meaningfully test the interactivity and functionality of the intended Lunchbox Community system, looking at testing the following aspects of it:
 * Leaderboard Connections and Rankings (with other families)
 * Social Feedback Communication Feature (including messaging, sending cheer button and reacting to messages)
-* Top Lunchbox and Favourites Feature
+* Top Lunchbox and Favourites Feature (including allowing everyone to see which family favourites which lunchbox/es)
 
 ### Experience Prototype 5: Lunchbox Community
 
 **Protocol:**
-This prototype and evaluation will involve evaluating the proposed interactivity of the Lunchbox Community feature in the Lunchbox Thyme application in order to evaluate a meaningful and intended experience of target families utilising the application. The following tasks will be carried out with two high-school families from the target group:
+This prototype and evaluation will involve evaluating the proposed interactivity of the Lunchbox Community feature in the Lunchbox Thyme application in order to evaluate a meaningful and intended experience of target families utilising the application. The same two families from the previous experience prototyping sessions will be engaged with. The following tasks will be carried out with these two high-school families:
 1. Each family will be supplied with an iPad (with a standing case) to display on their kitchen bench for a three day period (Sunday, Monday, Tuesday).
 2. Through the iPad, each family will be connected to the Lunchbox Community, which consists of a custom Facebook Messenger chat with each family being a member.
 3. The Lunchbox Community will be customised to simulate and showcase the functionality and interactivity of the actual Lunchbox Thyme Lunchbox Community feature. As the device is proposed to be displayed on the kitchen bench, an important location for the purpose and function of the application, each family will have a joint account for the community. The chat will include a “cheer” button to send a cheer, heart reactions, the possibility for families to communicate with one another for feedback and discussion on the topic of school and work lunchboxes. The Lunchbox Community will also display a real-time updated leaderboard, showcasing the top lunchboxes of the week. The top lunchboxes of the week will also be visually displayed and families can add them to their favourites through a heart reaction.
 4. Users will be asked to keep the iPad on their kitchen bench for the trial period and have their notifications turned on.
-5. The interactions will be simulated in real-time and this will be completed by allowing each family member to plan their lunchbox. A Google Form will be sent through the Lunchbox Community on Sunday, alongside a reminder for each individual: Time to Plan Your Lunchboxes.
+5. The interactions will be simulated in real-time and this will be completed by allowing each family member to plan their lunchbox. A Google Form will be sent through the Lunchbox Community on Sunday, alongside a reminder for each individual: Time to Plan Your Lunchboxes. 
+[Link to Lunchbox Builder Form](https://forms.gle/Bw4ZuByRGTHEUGS99)
 6. Each user will need to complete the form by planning their lunchbox for Monday and Tuesday.
 7. To replicate the proposed interactivity of the application and its leaderboard on the Lunchbox Community page, an updated leaderboard will be sent through the Lunchbox Community chat successively, as each user completes their lunchbox plan. This leaderboard will be custom created in a digital format and will mirror that of the application’s leaderboard. This directly replicates the proposed interactivity and functionality of the application, where the leaderboard will update in real-time as each user completes their lunchbox plan.
+[Link to Initial Blank Leaderboard](https://keepthescore.co/board/vwfhjlxuwar/)
 8. After all users have completed their lunchbox plans and submitted the form, a message will be sent to the Lunchbox Community, showcasing the top lunchboxes and their contents. This replicates the intended application, where top users’ lunchboxes are displayed. Families are able to add particular lunchboxes to their favourites by reacting to the lunchbox. All other families can see the visibility of who favourites what, in line with the application’s intended functionality.
 9. Families are then connected with one another and this creates space for communication and collaboration with one another.
-10. After the end of the trial period, each family will be interviewed (on Wednesday night after school/work). These will be situated interviews, interviews conducted in the direct environment of the intended experience, that of the kitchen bench. 
+10. After the end of the trial period, each family will be interviewed (on Wednesday night after school/work). These will be situated interviews, interviews conducted in the direct environment of the intended experience, that of the kitchen bench.  
 
-
+**Findings:** 
 Users would like to “like” leaderboards and people’s choice awarded to most liked 
 Notifications for successful meal plan complete
 Split school and work leaderboards as workers usually have healthier lunches and less “student-friendly”
