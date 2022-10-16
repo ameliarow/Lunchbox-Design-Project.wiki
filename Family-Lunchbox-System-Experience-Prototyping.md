@@ -31,7 +31,7 @@ Experience prototyping results and feedback were useful in better understanding 
 * Users liked how the purpose of the reminder was shared and that it was not just targeting one person, everyone had a role in achieving it (sense of collaboration and cooperation)
 * Users prefer the lunchbox reminder to come during the day on a weekend day, this is more realistic and practical given the upcoming school week
 * Users found that it was useful to get a reminder on a task that they would otherwise not think of remembering (users only remember during the weekday), so in this way it was a "relief" to get it out the way and "ticked off"
-* The wording of the reminder was found to not be descriptive of the task and users suggested to make it more relevant of the purpose of the planning
+* The wording of the reminder was found to not be descriptive of the task and users suggested to make it more relevant of the purpose of the planning (such as: Time to Plan Your Lunchboxes for Next Week)
 
 ## Experience Prototype 2: Lunchbox Builder
 The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
