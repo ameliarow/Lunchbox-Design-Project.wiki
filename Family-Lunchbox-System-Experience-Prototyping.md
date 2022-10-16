@@ -2,6 +2,11 @@
 As I evaluated my medium-fidelity prototype, I also designed and planned several experience prototyping evaluations. I designed these experience prototypes as I wanted to test my family lunchbox system idea in a more realistic and functional setting in order to learn and better understand the problem space of lunchbox planning and packing as well as how high school families use the idea and therefore, the future product. These sessions allowed me to meaningfully test my prototype's key features in the setting of a target family home as well as test the product in the same location, context-specific to the kitchen bench. These sessions were extremely valuable and significant in uncovering useful insights and interesting findings into how social and mobile technologies can be incorporated effectively into a product in order to facilitate positive healthy eating behavioural change for students and parents. I spent time planning and designing four main experience prototypes, each looking at testing the functionality of a specific social and/or mobile feature from the current family lunchbox planning system, including lunchbox planning notifications, the lunchbox builder, shared weekly lunch plan calendar and family progress/leaderboard.
 
 ## Experience Prototyping Plan
+Two target high school families were involved throughout all experience prototyping sessions. Note: user names were omitted due to privacy reasons and the following descriptors were used.
+
+Family A consisted of Mother A, Father A, Year 8 Student and Year 11 Student.
+
+Family B consisted of Mother B, Year 7 Student and Year 9 Student.
 
 ### Prototype 1: Lunchbox Planning Notifications
 The first experience prototype involved testing the lunchbox planning reminders with users to determine the effectiveness and practicality of notifications to remind each family member to build and complete their weekly lunchbox plan.
