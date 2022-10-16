@@ -1,5 +1,5 @@
 ## Summary
-Following medium-fidelity prototype and experience prototype evaluations, I worked on refining the prototype to create an updated high-fidelity prototype, for the newly named _Lunchbox Thyme_ system.
+Following medium-fidelity prototype and experience prototype evaluations, I worked on refining the prototype to create an updated high-fidelity prototype, for the newly named _Lunchbox Thyme_ system. The high-fidelity prototype consists of a highly-refined _Figma_ interactive prototype as well as an interactive experience prototype evaluation experience that was tested with two target families over a 3-day trial period. This process of prototyping and meaningful evaluation was found to be most conducive to the design, development and evaluation of effective social and mobile features within the proposed family lunchbox planning system and aided in producing a suite of evaluated concept insights that will meaningfully inform the build of the future _Lunchbox Thyme_ product.
 
 ## High-Fidelity Prototype
 Refined from testing results 
