@@ -37,7 +37,9 @@ This prototype and evaluation will involve evaluating the proposed interactivity
 
 [Lunchbox Builder Form Responses](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/Lunchbox%20Builder%20(Responses)%20-%20Form%20responses%201-2.pdf)
 
-**Lunchbox Community Prototype Images** (Note: from the point of view of myself, the "testing organiser". Names have been omitted.)
+**Lunchbox Community Prototype Images** 
+
+(Note: Images captured from the point of view of myself, the "testing organiser". Names have been omitted.)
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp1.jpg">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp2.jpg">
