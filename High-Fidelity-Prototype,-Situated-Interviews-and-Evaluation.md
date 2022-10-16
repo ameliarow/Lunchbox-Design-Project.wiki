@@ -90,4 +90,32 @@ A third and final round of user testing and evaluations was conducted with the h
 
 **High-Fi Testing Results:** [Testing Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/High%20Fidelity%20Prototype%20Evaluation%20Results.pdf)
 
+From the high-fidelity prototype evaluations, users effectively interacted with the final prototype and were able to gain a deeper insight into the different features of the family lunchbox planning system. Users really liked the Lunchbox Community feature and found it to be very motivating and engaging. They liked how the feature gave them new ideas and allowed them to connect with different families and peers. 
+
+_"I think it brings the family together in a way and helps the whole family eat more healthier and it’s an app that the family does together. It’s really important, a lot of apps are individual or with people outside the home but what I liked about this app is it actually involved all the family members and it kinda creates unity, it’s like sitting down for dinner. This is in a way bringing the family back. I like it that way especially. And it motivates."_
+
+_"...it’s very educational but in a fun way. Like you learn how to be healthy without being told by either your parents or anyone in your family. You just learn it yourself and I think that’s really more effective."_
+
+
+_"Being on the kitchen bench is a really good location and it’s just a tap away to see what to put into your lunchbox so it cuts the time of preparing your lunch by so much, it saves you so much time when you’re in a rush. Saves a lot of time and headache of what to take."_
+
+_"It motivates people to want to eat healthy because you see what others eat so it diversifies your food."_
+
+_"I really like the chat to be able to connect with the others in the group and try to help each other do better."_
+
+_"maybe adding some game features in learn and maybe a community forum that goes into everyone who uses this app and they could share recipes..."_
+
+Several suggestions and feedback for future consideration included:
+* Refining the lunchbox community page to have more obvious winners/badges as well as which leaderboard is for school and which is for work.
+* More selection in each category on display as well as a larger selection of customised food items (food database)
+* Making a mobile option for the application
+* Bigger headings and different colours to stand out more
+* Include vitamins or benefits of the foods or food groups, such as if you want to lose weight - cater for different dietary/allergen needs
+* Area to see who topped previous weeks' leaderboards
+* Tick icon or highlighting the day of the week you are currently on (in Home)
+* Adding a quiz or gamification to the Learn feature
+* Including recipes for each lunchbox recommendation and the option to share recipes with other families
+* Potentially having the chat or forum on another page
+* Sharing lunchboxes or photos with others
+
 
