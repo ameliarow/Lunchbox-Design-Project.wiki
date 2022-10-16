@@ -53,7 +53,14 @@ This task will be completed with two families and will be done in lieu of the lu
 
 **Family A:**
 
+Favourites:
+* Year 8: Salami, pizza shapes, raspberries
+* Year 11: Strawberry jelly, rockmelon, rice cakes
+* Mother A: Smoked salmon bagel, lasagna, chickpea salad
+* Father A: Olives, watermelon, pesto pasta
+
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a1.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2fava.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a2.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a4.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a5.png" height="300">
