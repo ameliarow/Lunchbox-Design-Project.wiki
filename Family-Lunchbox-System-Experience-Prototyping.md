@@ -23,6 +23,8 @@ This task will involve testing the notifications feature of the app. The followi
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family1.jpg" height="400">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family2.jpg" height="400">
 
+[User Lunchbox Builder Sample Responses](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/lunchboxbuilderresponses.pdf)
+
 ## Experience Prototype 2: Lunchbox Builder
 The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
 
@@ -34,6 +36,10 @@ This task will be completed with two families and will be done in lieu of the lu
 4. Users will be able to “remove” or “add” various items.
 5. Users will be able to see “Favourites” - their own as well as their family’s favourites will be showcased on paper.
 6. Once the user is finished planning their two lunchboxes they will be asked several questions (as a family) regarding how they found the process and if it was motivating and helpful in making healthy lunchbox choices. They will also be asked if they found the shared favourites option useful.
+
+**Lunchbox Builder Set Up:**
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/materials.png" width="500">
 
 ### Outcomes, Results and Findings
 
