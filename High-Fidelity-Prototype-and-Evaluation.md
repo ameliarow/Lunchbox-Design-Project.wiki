@@ -1,7 +1,20 @@
 ## Summary
 Following medium-fidelity prototype and experience prototype evaluations, I worked on refining the prototype to create an updated high-fidelity prototype, for the newly named _Lunchbox Thyme_ system.
 
+## High-Fidelity Prototype
+Refined from testing results 
+Changes from experience prototyping
+Updated social/mobile features → lunchbox community
+Future work considerations (mobile app, swaps)
+
+
+## High-Fidelity Prototype Evaluation
+
+
+
 ## High Fidelity Interactivity Prototyping and Social Family Evaluation
+A final and fifth experience prototype was created to meaningfully evaluate the interactivity and functionality of the system, given the limited constraints of the _Figma_ prototype. However, this method was evaluated to be most effective as it allowed for real-life evaluation over 2 days, something which a developed product would not allow as realistically, therefore this method was chosen, which allowed of more time to be spent evaluating with real families as apposed to developing a potentially user-unfriendly but more functional system.
+
 From experience prototyping results, families commented and suggested to see more people on the leaderboard as this would be even more motivating. This was also brought up by one user from the medium-fidelity evaluations.
 
 As my concept involved a community leaderboard with data from many families, this was identified to need to be simulated regardless of prototype development platform. Therefore, I spent time creatively planning an interactive final experience prototype that would best encapsulate the full suite of interactivity and features that are within my proposed lunchbox community leaderboard feature. 
@@ -30,13 +43,3 @@ This prototype and evaluation will involve evaluating the proposed interactivity
 Users would like to “like” leaderboards and people’s choice awarded to most liked 
 Notifications for successful meal plan complete
 Split school and work leaderboards as workers usually have healthier lunches and less “student-friendly”
-
-## High-Fidelity Prototype
-Refined from testing results 
-Changes from experience prototyping
-Updated social/mobile features → lunchbox community
-Future work considerations (mobile app, swaps)
-
-
-## High-Fidelity Prototype Evaluation
-
