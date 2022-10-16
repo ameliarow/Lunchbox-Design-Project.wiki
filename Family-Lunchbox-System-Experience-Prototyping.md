@@ -1,30 +1,32 @@
 ## Summary
 As I evaluated my medium-fidelity prototype, I also designed and planned several experience prototyping evaluations. I designed these experience prototypes as I wanted to test my family lunchbox system idea in a more realistic and functional setting in order to learn and better understand the problem space of lunchbox planning and packing as well as how high school families use the idea and therefore, the future product. These sessions allowed me to meaningfully test my prototype's key features in the setting of a target family home as well as test the product in the same location, context-specific to the kitchen bench. These sessions were extremely valuable and significant in uncovering useful insights and interesting findings into how social and mobile technologies can be incorporated effectively into a product in order to facilitate positive healthy eating behavioural change for students and parents. I spent time planning and designing four main experience prototypes, each looking at testing the functionality of a specific social and/or mobile feature from the current family lunchbox planning system, including lunchbox planning notifications, the lunchbox builder, shared weekly lunch plan calendar and family progress/leaderboard.
 
-## Experience Prototyping Plan
+## Families
 Two target high school families were involved throughout all experience prototyping sessions. Note: user names were omitted due to privacy reasons and the following descriptors were used.
 
 Family A consisted of Mother A, Father A, Year 8 Student and Year 11 Student.
 
 Family B consisted of Mother B, Year 7 Student and Year 9 Student.
 
-### Prototype 1: Lunchbox Planning Notifications
+## Experience Prototype 1: Lunchbox Planning Notifications
 The first experience prototype involved testing the lunchbox planning reminders with users to determine the effectiveness and practicality of notifications to remind each family member to build and complete their weekly lunchbox plan.
 
-**Protocol:**
+### Protocol
 This task will involve testing the notifications feature of the app. The following tasks will be carried out with users from the target group:
 1. Users will be given a printed template of the lunchbox builder for five days and will be required to complete it once they receive the meal planning notification. [Link to Supplied Template](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/LunchboxPlanP1.png)
 2. Users will be notified when the lunchbox planning event is live through the creation of a Google Calendar event.
 3. Users will need to respond "Yes" to the event once they have completed their lunchbox plan to show that they have finished it.
 4. Following this, users will be interviewed and asked how they found the notifications and if they were beneficial in helping them to complete their meal plan. Questions will also be asked regarding the timing, occurrence and display of reminders.
 
+### Outcomes, Results and Findings
+
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family1.jpg" height="400">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family2.jpg" height="400">
 
-### Prototype 2: Lunchbox Builder
+## Experience Prototype 2: Lunchbox Builder
 The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
 
-**Protocol:**
+### Protocol
 This task will be completed with two families and will be done in lieu of the lunchbox planning process feature. Users will begin their lunchbox planning and will be provided with physical categorised lunchboxes for each day of two-day trial (Monday and Tuesday). The user will systematically work through planning each lunchbox and adding their desired food items for the coming Monday and Tuesday (on paper). Users will be able to see a real-life lunchbox building process. These results will be used for the next prototype’s data.
 1. Each member of the family will be asked to state their top 3 favourite lunchbox food items. These will be used as part of the favourites section in the lunchbox builder.
 2. Users will be supplied with two sectioned and labelled lunchboxes.
@@ -33,11 +35,12 @@ This task will be completed with two families and will be done in lieu of the lu
 5. Users will be able to see “Favourites” - their own as well as their family’s favourites will be showcased on paper.
 6. Once the user is finished planning their two lunchboxes they will be asked several questions (as a family) regarding how they found the process and if it was motivating and helpful in making healthy lunchbox choices. They will also be asked if they found the shared favourites option useful.
 
+### Outcomes, Results and Findings
 
-### Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
+## Experience Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
 The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
 
-**Protocol:**
+### Protocol
 This task will involve testing the shared lunchbox plan feature in the context setting (kitchen bench). This will involve utilising the lunchbox plan data retrieved from the previous prototype to generate a weekly (in this case 2 day) lunchbox plan for each family. This will be displayed on a stand and will be given to each family to display on their kitchen bench for the 2-day trial period. During this period, users will be asked to follow through with the plan each morning as they come to pack their school and work lunches.
 1. Users will be supplied with their personalised-lunchbox plan for the trial period.
 2. Users will place this plan on their kitchen bench for the entire trial period.
@@ -46,17 +49,19 @@ This task will involve testing the shared lunchbox plan feature in the context s
 5. The same process will be repeated for another trial (of 2 days).
 6. At the end of the second trial, user progress will be observed - this will involve observing if family members chose healthier options for the second trial to see if they were motivated to make healthier choices based on seeing each others’ shared lunchbox plans. Users will also be interviewed once again.
 
-### Prototype 4: Family Progress and Healthy Rating Leaderboard
+### Outcomes, Results and Findings
+
+## Experience Prototype 4: Family Progress and Healthy Rating Leaderboard
 The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
 
-**Protocol:**
+### Protocol
 This task will involve testing the feature of socially-sharing each family member’s progress and healthiness ratings for each lunchbox. Users will be supplied with a “stand” showcasing the family’s healthiness leaderboard for the trial period (based on their lunchbox plan) as well as a progress breakdown.
 1. Families will be supplied with a personalised-stand which has been generated based on their lunchbox plan (genuine healthiness ratings family leaderboard for each person as well as progress breakdown for each person).
 2. Families will be asked to place this stand on their kitchen bench for the entire trial period (2 days).
 3. At the end of the trial period, this will be repeated again for the second period with a new lunchbox plan and therefore new stand information.
 4. At the end of both trials, families will be interviewed and asked how they found the leaderboard ratings as well as if they found it effective to see everyone’s individual progress in a public format. It will also be observed if families made healthier choices for the second trial period based on motivation received from viewing the leaderboard. Families will also be asked if the leaderboard motivated them to make healthier choices for the second trial period.
 
-## Outcomes, Results and Findings
+### Outcomes, Results and Findings
 
 ## Changes Made
 
