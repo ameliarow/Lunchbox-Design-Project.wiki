@@ -37,12 +37,24 @@ This prototype and evaluation will involve evaluating the proposed interactivity
 
 [Lunchbox Builder Form Responses](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/Lunchbox%20Builder%20(Responses)%20-%20Form%20responses%201-2.pdf)
 
-Users would like to “like” leaderboards and people’s choice awarded to most liked 
-Notifications for successful meal plan complete
-Split school and work leaderboards as workers usually have healthier lunches and less “student-friendly”
+Overall, the lunchbox community prototype experience and family evaluations were extremely beneficial and successful in further advancing the design process and understanding of the healthy eating lunchbox domain. Both families successfully took part in the experience and situated interviews and I was able to gather valuable insights and feedback to inform the high fidelity prototype design as well as future build work. Both families enjoyed the experience and found it positive and useful. They offered useful feedback and explained how they found the different aspects of the lunchbox community chat. Overall, they found the lunchbox community to be motivating, encouraging and effective in helping to talk about eating healthier as well as wanting to make healthier choices in the long-term. Several improvements were suggested including potentially splitting the leaderboard to include school and work lunchboxes (as parents generally have different goals and lunchbox contents which may affect the student leaderboard), creating an option to potentially "like" different rankings on the leaderboard itself as well as adding a people's choice award for the most liked lunch or ranking and having an option to share different lunchbox recipes.
+
+Several user comments from situated interviews included:
+
+_“I actually really liked seeing what others were eating, what the other family was having for lunch. It was also nice to be on the leaderboard we had a healthy lunch which was good to see. I feel seeing what other families eat made all of us aware of what’s healthy and what we should pack in the lunchbox. It’s nice to chat.”_
+
+_“It was fun walking by the iPad and messaging the other family after school.”_
+
+_“The chatting with the other family was interesting and fun. It helped the whole family become more interested in lunchbox packing.”_
+
+_"“I really liked the kitchen bench as it's the centre of the house and everyone visits it. Because we come and go it was a really good place to have this device and everyone was part of it.”_
+
+_"Maybe we could share recipes or share meals. Maybe we could take photos of our lunchbox even and upload them just to give more ideas that could be something. Like especially for recipes that are more unique sending photos is cool. Even sharing specials of fruits or vegetables on sale that was really helpful."_
+
+_“It made a boring task we have more fun and cool.”_
 
 ## High-Fidelity Prototype
-The following high-fidelity prototype was designed on _Figma_ in response to feedback gained from previous evaluations. This prototype included updated social and mobile features (Lunchbox Community).
+The following high-fidelity prototype was designed on _Figma_ in response to feedback gained from previous evaluations as well as the interactive lunchbox community experience prototype evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience.
 
 **PROTOTYPE IMAGE**
 
