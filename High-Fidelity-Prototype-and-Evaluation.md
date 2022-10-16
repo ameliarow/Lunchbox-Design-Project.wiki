@@ -56,7 +56,7 @@ _“It made a boring task we have more fun and cool.”_
 ## High-Fidelity Prototype
 The following high-fidelity prototype was designed on _Figma_ in response to feedback gained from previous evaluations as well as the interactive lunchbox community experience prototype evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience.
 
-**PROTOTYPE IMAGE**
+**PROTOTYPE IMAGE + Link**
 
 ### Lunchbox Thyme Features
 The following key features are included in the _Lunchbox Thyme_ Prototype:
@@ -84,6 +84,10 @@ The Lunchbox Community page is a significant aspect of the system and allows fam
 The Leaderboards showcase real-time rankings of the top five school lunchboxes of the week as well as the top five work lunchboxes. Users are able to see clearly the name and star rating of the top lunchboxes as well as "like" the lunchboxes they like best. The leaderboard also displays two badges, one for the first place lunchbox winner and another for the people's choice winner, which is the ranking with the most likes.
 
 ## High-Fidelity Prototype Evaluation
+A third and final round of user testing and evaluations was conducted with the high-fidelity prototype. These testing sessions were aimed at evaluating the interactivity, effectiveness and social and mobile features of the lunchbox system with high school parents and high school students. This assisted in determining the effectiveness of the refined social and mobile computing features as well as uncover recommendations, suggestions and considerations for future product iterations.
 
+**High-Fi Testing Protocol:** [Testing Protocol](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/High-Fi%20Testing%20Protocol.pdf)
+
+**High-Fi Testing Results:** [Testing Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/High%20Fidelity%20Prototype%20Evaluation%20Results.pdf)
 
 
