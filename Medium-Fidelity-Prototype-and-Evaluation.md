@@ -16,6 +16,7 @@ A second round of user testing and evaluations was conducted with the medium-fid
 **Medium-Fi Testing Results:** [Testing Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/Medium-Fidelity%20Prototype%20Evaluation%20Results.pdf)
 
 **Year 9 High School Student User Evaluating Prototype:**
+
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t1.png" width="250">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t2.png" width="250">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Medium%20Fidelity%20Prototyping/t3.png" width="250">
