@@ -36,6 +36,14 @@ This task will be completed with two families and will be done in lieu of the lu
 6. Once the user is finished planning their two lunchboxes they will be asked several questions (as a family) regarding how they found the process and if it was motivating and helpful in making healthy lunchbox choices. They will also be asked if they found the shared favourites option useful.
 
 ### Outcomes, Results and Findings
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a1.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a2.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a4.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a5.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2father.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2mothera.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2year11.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2year8.png" height="300">
 
 ## Experience Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
 The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
