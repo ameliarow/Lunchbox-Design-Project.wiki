@@ -36,14 +36,19 @@ This task will be completed with two families and will be done in lieu of the lu
 6. Once the user is finished planning their two lunchboxes they will be asked several questions (as a family) regarding how they found the process and if it was motivating and helpful in making healthy lunchbox choices. They will also be asked if they found the shared favourites option useful.
 
 ### Outcomes, Results and Findings
+
+**Family A:**
+
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a1.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a2.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a4.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2a5.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2father.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2mothera.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2year11.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2year8.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2father.png" width="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2mothera.png" width="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2year11.png" width="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2year8.png" width="200">
+
+**Family B:**
 
 ## Experience Prototype 3: Shared Weekly Lunchbox Plan "Calendar"
 The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
@@ -58,6 +63,10 @@ This task will involve testing the shared lunchbox plan feature in the context s
 6. At the end of the second trial, user progress will be observed - this will involve observing if family members chose healthier options for the second trial to see if they were motivated to make healthier choices based on seeing each others’ shared lunchbox plans. Users will also be interviewed once again.
 
 ### Outcomes, Results and Findings
+**Family A:**
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a1.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a2.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a3.png" height="300">
 
 ## Experience Prototype 4: Family Progress and Healthy Rating Leaderboard
 The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
@@ -70,6 +79,12 @@ This task will involve testing the feature of socially-sharing each family membe
 4. At the end of both trials, families will be interviewed and asked how they found the leaderboard ratings as well as if they found it effective to see everyone’s individual progress in a public format. It will also be observed if families made healthier choices for the second trial period based on motivation received from viewing the leaderboard. Families will also be asked if the leaderboard motivated them to make healthier choices for the second trial period.
 
 ### Outcomes, Results and Findings
+**Family A:**
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4ai.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a2.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a3.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a5.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a6.png" height="300">
 
 ## Changes Made
 
