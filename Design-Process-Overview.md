@@ -23,6 +23,7 @@ instructions for how to deploy and use it, including any login credentials
 what is the problem/opportunity space and how did you address it?
 
 ## Problem Space
+The specific subdomain I explored within the domain of Healthy Lifestyle Education, consisted of Unhealthy Eating in School and Work Lunchboxes. [[Domain Research]] uncovered that unhealthy eating and poor nutrition is an increasingly significant issue affecting the health and wellbeing of school students and their working parents, with many families struggling to plan and prepare healthy and nutritious meals that include sufficient nutrients needed for a healthy life. In particular, with the increasing availability of processed and packaged foods, many high school families are finding it increasingly difficult to pack healthy lunchboxes for the school and work week. High school students and their working parents, lead busy full-time lifestyles and are often susceptible to 
 
 ## Solution Space
 
