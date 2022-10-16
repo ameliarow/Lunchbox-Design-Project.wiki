@@ -33,6 +33,10 @@ This prototype and evaluation will involve evaluating the proposed interactivity
 10. After the end of the trial period, each family will be interviewed (on Wednesday night after school/work). These will be situated interviews, interviews conducted in the direct environment of the intended experience, that of the kitchen bench.  
 
 **Findings:** 
+[Situated Interview Results](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/Lunchbox%20Community%20Situated%20Interview%20Results.pdf)
+
+[Lunchbox Builder Form Responses](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/Lunchbox%20Builder%20(Responses)%20-%20Form%20responses%201-2.pdf)
+
 Users would like to “like” leaderboards and people’s choice awarded to most liked 
 Notifications for successful meal plan complete
 Split school and work leaderboards as workers usually have healthier lunches and less “student-friendly”
