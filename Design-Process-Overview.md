@@ -57,10 +57,13 @@ In order to effectively and meaningfully engage high school families to feel mot
 
 **Public/Private:** the system is designed for private use within the family household and with a small group of personally-connected families within the lunchbox community.
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/contextsketch.png" width = "500">
+
+_Lunch Thyme Context-Specific Sketch_
+
 # Process
-
+_Lunchbox Thyme_ was 
 how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
-
 
 ## Domain Research, User Discovery + Establishing Requirements
 
