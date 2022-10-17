@@ -83,7 +83,7 @@ _"I don’t know what healthy eating even is..."_
 
 _"I’m becoming aware we are eating unhealthy but I don’t know where to start."_
 
-_"Weekday lunches are quite rushed and difficult to prepare as I work full time..."
+_"Weekday lunches are quite rushed and difficult to prepare as I work full time..."_
 
 "My mum works a few days a week and she has no time to pack her lunch so she usually eats my leftovers from my lunch and she gets some fruit from the fridge like cucumbers - whatever she sees she gets, like leftovers.
 ## Initial Design
