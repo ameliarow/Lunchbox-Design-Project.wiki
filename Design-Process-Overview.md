@@ -165,15 +165,40 @@ _Prototype 3 Evaluation (family B)_
 
 _Prototype 4 Evaluation (family B)_
 
-Overall, the four experience prototype sessions were highly valuable and extremely useful in further justifying the proposed family lunchbox planning system as well as meaningfully and effectively evaluating key social and mobile aspects and functionality of the application in a creative, realistic and relevant environment. By engaging with two real-life high school families and integrating the prototypes within their real-life school/work week, I was able to gain valuable first-hand insights into each aspect of my design and learn how to make it more effective and refined in order to better represent and cater for my target group of high school families. I was also able to gain some very interesting insights and learn how families would use such a solution in future. Users commented on the effectiveness of the leaderboard, in particular, and how it aided in creating a strong motivation to pick healthy lunchbox items within the family. Again, the suggestion to include other families or friends on the leaderboard was offered in order to further enhance the element of social connection and collaboration within the system.
+Overall, the four experience prototype sessions were highly valuable and extremely useful in further justifying the proposed family lunchbox planning system as well as meaningfully and effectively evaluating key social and mobile aspects and functionality of the application in a creative, realistic and relevant environment. By engaging with two real-life high school families and integrating the prototypes within their real-life school/work week, I was able to gain valuable first-hand insights into each aspect of my design and learn how to make it more effective and refined in order to better represent and cater for my target group of high school families. I was also able to gain some very interesting insights and learn how families would use such a solution in future. Users commented on the effectiveness of the leaderboard, in particular, and how it aided in creating a strong motivation to pick healthy lunchbox items within the family. Again, the suggestion to include other families or friends on the leaderboard was offered in order to further enhance the element of social connection and collaboration within the system. **Please see:** [[Family Lunchbox System Experience Prototyping]].
 
+## High Fidelity Prototype, Situated Interviews and Evaluation
+Following medium-fidelity prototype and experience prototype evaluations, I worked on refining the prototype to create an updated high-fidelity prototype, for the newly named _Lunch Thyme_ system. The high-fidelity prototype consists of a highly-refined interactive prototype as well as an interactive experience prototype evaluation experience that was tested with two target families over a 3-day trial period. This process of prototyping and meaningful evaluation was found to be most conducive to the design, development and evaluation of effective social and mobile features within the proposed family lunchbox planning system and aided in producing a suite of evaluated concept insights that will meaningfully inform the build of the future _Lunch Thyme_ product (**please see** [[High Fidelity Prototype, Situated Interviews and Evaluation]]).
 
+In response to the previous round of evaluations and experience prototypes, I iterated my design to include a new feature, the Lunchbox Community, consisting of a social "amongst-family" leaderboard, lunchbox chat and lunchbox library. I then took my updated Lunchbox Community feature and created an in-depth experience prototype interactive evaluation experience to test with two target high school families. I spent time creatively planning an interactive final experience prototype that would best encapsulate the full suite of interactivity and features that are within my proposed lunchbox community leaderboard feature in order to most realistically evaluate this new social features with target users. This prototype also included planning and conducting two situated interviews (one with each family) following the prototyping sessions.
 
+This experience prototype aimed to meaningfully test the interactivity and functionality of the intended Lunchbox Community system, looking at testing the following aspects of it:
 
+* Leaderboard Connections and Rankings (with other families)
+* Social Feedback Communication Feature (including messaging, sending cheer button and reacting to messages)
+* Top Lunchbox and Favourites Feature (including allowing everyone to see which family favourites which lunchbox/es)
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp1.jpg">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp2.jpg">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/finalleaderboard.jpg" width="300">
 
+_Lunchbox Community Experience Prototype Features and Evaluation_
 
-## High-Fidelity Proof-of-Concept Prototype + Evaluation
+Overall, the lunchbox community prototype experience and family evaluations were extremely beneficial and successful in further advancing the design process and understanding of the healthy eating lunchbox domain. Both families successfully took part in the experience and situated interviews and I was able to gather valuable insights and feedback to inform the high fidelity prototype design as well as future build work. Several improvements were suggested including potentially splitting the leaderboard to include school and work lunchboxes (as parents generally have different goals and lunchbox contents which may affect the student leaderboard), creating an option to potentially "like" different rankings on the leaderboard itself as well as adding a people's choice award for the most liked lunch or ranking and having an option to share different lunchbox recipes.
+
+_Some User Comments:_
+
+Several user comments from situated interviews included:
+
+_“I actually really liked seeing what others were eating, what the other family was having for lunch. It was also nice to be on the leaderboard we had a healthy lunch which was good to see. I feel seeing what other families eat made all of us aware of what’s healthy and what we should pack in the lunchbox. It’s nice to chat.”_
+
+_“The chatting with the other family was interesting and fun. It helped the whole family become more interested in lunchbox packing.”_
+
+_"Maybe we could share recipes or share meals. Maybe we could take photos of our lunchbox even and upload them just to give more ideas that could be something. Like especially for recipes that are more unique sending photos is cool. Even sharing specials of fruits or vegetables on sale that was really helpful."_
+
+_“It made a boring task we have more fun and cool.”_
+
+I then worked on refining and designing the final proof-of-concept high-fidelity prototype in response to feedback from evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience. The prototype was evaluated with users in a final round of user testing to determine improvements and suggestions for future iterations and build.
 
 # Group Dynamic
 
