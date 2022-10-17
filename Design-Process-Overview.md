@@ -203,7 +203,6 @@ I then worked on refining and designing the final proof-of-concept high-fidelity
 _High-Fidelity Prototype Design_
 
 # Group Dynamic
-
-Include a list of who did what in the project.
+With the design project carried out within the group, as an individual I completed all aspects of the project myself. Group processes involved general domain discussions that complemented the theme of Healthy Lifestyle Education.
 
 # References
