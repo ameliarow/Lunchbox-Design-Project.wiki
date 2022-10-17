@@ -150,7 +150,7 @@ Two target high school families (total of 7 individuals) were involved throughou
 
 1. Lunchbox Planning Notifications: The first experience prototype involved testing the lunchbox planning reminders with users to determine the effectiveness and practicality of notifications to remind each family member to build and complete their weekly lunchbox plan.
 2. Lunchbox Builder: The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
-3 Shared Weekly Lunchbox Plan "Calendar": The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
+3. Shared Weekly Lunchbox Plan "Calendar": The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
 4. Family Progress and Healthy Rating Leaderboard: The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/materials.png" width="300">
