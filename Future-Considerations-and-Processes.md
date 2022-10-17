@@ -1,6 +1,7 @@
 ## Summary
 
-FUTURE FEATURES:
+## Future Considerations
+
 * further investigation into Groceries?
 * mobile application
 * Editing food
@@ -10,7 +11,7 @@ FUTURE FEATURES:
 * Challenge: will you take one of the top lunches? = badge
 
 
-framework
+## Application of Healthy Eating Framework
 
 ## Social and Mobile Theory
 In order to effectively and meaningfully engage high school families to feel motivated to adopt healthier lunchbox habits, the following social and mobile theory guided the entire concept design process and formed a core and fundamental aspect of the entire solution design.
