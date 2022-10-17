@@ -100,6 +100,19 @@ _A user storyboard was created to highlight and illustrate an example family eng
 _Initial Design and Ideation Sketches_
 
 ## Low-Fidelity Prototype + Evaluation
+From initial concept design and target user analysis, low-fidelity paper prototypes were consequently produced. Corresponding user evaluations were conducted to investigate the effectiveness, ease of use and perceived usefulness of the current concepts with target family users. I designed an initial family lunchbox planning system paper prototype from previous ideation and brainstorming processes. This design incorporated user insights gained from user and domain research. After designing the initial prototype, I conducted a casual evaluation with target users to understand their thoughts, perceptions, likes and dislikes of the concept and its design. I wanted to gather some initial feedback in order to ensure my design directions effectively targeted key social, mobile and user needs and requirements. I particularly wanted to explore what users thought of the family-collaborative nature of the design and whether the shared meal planning weekly "calendar" was intuitive and practical for every day family users. The evaluations I conducted were useful in informing my next design steps. Users related some confusion towards the lunchbox builder feature and its categories and this led me to organising an initial experience prototyping session, which helped me to evaluate the lunchbox builder and refine category names.
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Initial%20Design/initialdesign.jpeg" width = "500">
+_Initial Paper Prototype Design_
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/building1.jpeg" width = "200">
+_Lunchbox Builder Experience Prototype Session_
+
+I then iterated my initial paper prototype design to create my refined low-fidelity prototype in response to feedback from users. This refined design was then evaluated with users and I was able to gain further insights into how to improve on my concept design, including introducing a feature showcasing a breakdown of each family member's healthy lunchbox progress, which users described would motivate them further to eat healthier. This led to the refinement of updated prototype wireframes, including the design of the Family Progress feature in preparation for the next iteration.
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/lowfi.png" width = "600">
+_Low-Fidelity Paper Prototype_
+
 
 ## Medium-Fidelity Prototype + Evaluation
 
