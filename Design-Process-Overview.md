@@ -153,7 +153,7 @@ Two target high school families (total of 7 individuals) were involved throughou
 3 Shared Weekly Lunchbox Plan "Calendar": The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
 4. Family Progress and Healthy Rating Leaderboard: The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/materials.png" width="500">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/materials.png" width="300">
 
 _Lunchbox Builder Set Up_
 
@@ -186,9 +186,7 @@ _Lunchbox Community Experience Prototype Features and Evaluation_
 
 Overall, the lunchbox community prototype experience and family evaluations were extremely beneficial and successful in further advancing the design process and understanding of the healthy eating lunchbox domain. Both families successfully took part in the experience and situated interviews and I was able to gather valuable insights and feedback to inform the high fidelity prototype design as well as future build work. Several improvements were suggested including potentially splitting the leaderboard to include school and work lunchboxes (as parents generally have different goals and lunchbox contents which may affect the student leaderboard), creating an option to potentially "like" different rankings on the leaderboard itself as well as adding a people's choice award for the most liked lunch or ranking and having an option to share different lunchbox recipes.
 
-_Some User Comments:_
-
-Several user comments from situated interviews included:
+_Several user comments from situated interviews included:_
 
 _“I actually really liked seeing what others were eating, what the other family was having for lunch. It was also nice to be on the leaderboard we had a healthy lunch which was good to see. I feel seeing what other families eat made all of us aware of what’s healthy and what we should pack in the lunchbox. It’s nice to chat.”_
 
@@ -198,7 +196,7 @@ _"Maybe we could share recipes or share meals. Maybe we could take photos of our
 
 _“It made a boring task we have more fun and cool.”_
 
-I then worked on refining and designing the final proof-of-concept high-fidelity prototype in response to feedback from evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience. The prototype was evaluated with users in a final round of user testing to determine improvements and suggestions for future iterations and build.
+I then worked on refining and designing the final proof-of-concept high-fidelity prototype in response to feedback from evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience. The prototype was evaluated with users in a final round of user testing to determine improvements and suggestions for future iterations and build. **Please see:** [[High Fidelity Prototype, Situated Interviews and Evaluation]].
 
 # Group Dynamic
 
