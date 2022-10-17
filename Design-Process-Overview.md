@@ -71,6 +71,7 @@ Please refer to Process Documentation Pages (as linked throughout).
 how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
 
 ## Domain Research, User Discovery + Establishing Requirements
+I began my design process by conducting in-depth research into the domain of unhealthy lunchboxes as well as unhealthy eating amongst families (please see [[Domain Research]]). The insights gained through this research informed the user discovery processes I carried out. User research - both primary and secondary - was thoroughly conducted in order to determine key user needs, expectations, current habits, perceptions and thoughts of a potential lunchbox planning system (please see [[User Research and Establishing Requirements]]). This user research involved engaging with high school parents, students and teachers through interviews, observations, photo studies, as well as a survey to identify key needs and allow for initial design requirements to be effectively established. Key insights gained outlined the lunchbox planning and packing struggle high-school families experience, led by a lack of time and healthy eating knowledge. These important insights were effectively laid out through an Affinity Diagram, which allowed for initial design requirements to be established.
 
 ## Initial Design
 
