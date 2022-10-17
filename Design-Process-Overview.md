@@ -198,6 +198,10 @@ _“It made a boring task we have more fun and cool.”_
 
 I then worked on refining and designing the final proof-of-concept high-fidelity prototype in response to feedback from evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience. The prototype was evaluated with users in a final round of user testing to determine improvements and suggestions for future iterations and build. **Please see:** [[High Fidelity Prototype, Situated Interviews and Evaluation]].
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/highfidesign.jpg">
+
+_High-Fidelity Prototype Design_
+
 # Group Dynamic
 
 Include a list of who did what in the project.
