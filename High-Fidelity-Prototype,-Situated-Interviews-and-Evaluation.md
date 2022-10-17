@@ -64,6 +64,8 @@ _“It made a boring task we have more fun and cool.”_
 ## High-Fidelity Prototype
 The following high-fidelity prototype was designed on _Figma_ in response to feedback gained from previous evaluations as well as the interactive lunchbox community experience prototype evaluations. This prototype included updated social and mobile features (Lunchbox Community) as well as a refined overall user experience.
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/highfidesign.jpg">
+
 **PROTOTYPE IMAGE + Link**
 
 ### Lunchbox Thyme Features
