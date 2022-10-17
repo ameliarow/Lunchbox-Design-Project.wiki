@@ -106,7 +106,7 @@ From initial concept design and target user analysis, low-fidelity paper prototy
 
 _Initial Paper Prototype Design_
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/building1.jpeg" width = "200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Low%20Fidelity%20Prototyping/building1.jpeg" width = "400">
 
 _Lunchbox Builder Experience Prototype Session_
 
@@ -144,6 +144,34 @@ _"I like to see my friends because it's fun and then if my friends are on it and
 _Year 9 High School Student User Evaluating Prototype_
 
 ## Family Experience Prototyping
+As I evaluated my medium-fidelity prototype, I also designed and planned several experience prototyping evaluations. I designed these experience prototypes as I wanted to test my family lunchbox system idea in a more realistic and functional setting in order to learn and better understand the problem space of lunchbox planning and packing as well as how high school families use the idea and therefore, the future product. These sessions allowed me to meaningfully test my prototype's key features in the setting of a target family home as well as test the product in the same location, context-specific to the kitchen bench. These sessions were extremely valuable and significant in uncovering useful insights and interesting findings into how social and mobile technologies can be incorporated effectively into a product in order to facilitate positive healthy eating behavioural change for students and parents. I spent time planning and designing four main experience prototypes, each looking at testing the functionality of a specific social and/or mobile feature from the current family lunchbox planning system, including lunchbox planning notifications, the lunchbox builder, shared weekly lunch plan calendar and family progress/leaderboard. **Please see:** [[Family Lunchbox System Experience Prototyping]].
+
+Two target high school families (total of 7 individuals) were involved throughout all experience prototyping sessions. The following four experience prototypes were created, set-up and evaluated:
+
+1. Lunchbox Planning Notifications: The first experience prototype involved testing the lunchbox planning reminders with users to determine the effectiveness and practicality of notifications to remind each family member to build and complete their weekly lunchbox plan.
+2. Lunchbox Builder: The second experience prototype involved testing the lunchbox builder feature with families to see how each family member finds the experience and evaluate overall cohesiveness with the current design.
+3 Shared Weekly Lunchbox Plan "Calendar": The third experience prototype involved testing the shared weekly lunchbox plan "calendar" feature with families to see how effective the public and social visibility of each family member's planned lunchboxes was in influencing and motivating the family to make healthier lunchbox choices.
+4. Family Progress and Healthy Rating Leaderboard: The fourth experience prototype involved testing the family progress and healthy rating leaderboard feature with families to determine whether being able to view everyone's progress and healthy lunchbox ranking is conducive to healthy lunchbox behaviours.
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/materials.png" width="500">
+
+_Lunchbox Builder Set Up_
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a1.png" height="300">
+
+_Prototype 3 Evaluation (family B)_
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4a6.png" height="300">
+
+_Prototype 4 Evaluation (family B)_
+
+Overall, the four experience prototype sessions were highly valuable and extremely useful in further justifying the proposed family lunchbox planning system as well as meaningfully and effectively evaluating key social and mobile aspects and functionality of the application in a creative, realistic and relevant environment. By engaging with two real-life high school families and integrating the prototypes within their real-life school/work week, I was able to gain valuable first-hand insights into each aspect of my design and learn how to make it more effective and refined in order to better represent and cater for my target group of high school families. I was also able to gain some very interesting insights and learn how families would use such a solution in future. Users commented on the effectiveness of the leaderboard, in particular, and how it aided in creating a strong motivation to pick healthy lunchbox items within the family. Again, the suggestion to include other families or friends on the leaderboard was offered in order to further enhance the element of social connection and collaboration within the system.
+
+
+
+
+
+
 
 ## High-Fidelity Proof-of-Concept Prototype + Evaluation
 
