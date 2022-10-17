@@ -8,6 +8,9 @@
 
 ### Brochure
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/lunchthyme.app.png">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/lunchthyme.app-2.png">
+
 ### Features Guide
 
 ### Social Media 
