@@ -206,3 +206,17 @@ _High-Fidelity Prototype Design_
 With the design project carried out within a group setting, as an individual I completed all aspects of the project myself. Group processes involved general domain discussions that complemented the theme of Healthy Lifestyle Education.
 
 # References
+
+REFERENCES (HEALTHY LUNCHBOXES)
+https://d3n8a8pro7vhmx.cloudfront.net/genr8change/pages/171/attachments/original/1611197478/GenR8_CHange_lunchbox_planner_draft-page-001.jpg?1611197478 
+https://heas.health.vic.gov.au/schools/healthy-lunchboxes 
+https://heas.health.vic.gov.au/sites/default/files/pick-mix-lunchbox-poster.pdf
+https://www.dpvhealth.org.au/app/uploads/2020/08/DPVHealth_-Transition-Pack_HealthyEatingBrochure.pdf
+https://www.mhcs.health.nsw.gov.au/publications/7725/ahs-7725-eng.pdf/@@display-file/file/ahs-7725-eng.pdf
+https://static.wixstatic.com/media/9d5a8d_17b4a24d03ca4d58a33f14bbc0998c56~mv2.jpg/v1/fill/w_690,h_978,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/9d5a8d_17b4a24d03ca4d58a33f14bbc0998c56~mv2.jpg
+https://www.healthylunchboxweek.org.au/balance-the-box
+https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/healthy+living/healthy+eating/healthy+eating+tips/healthy+lunchboxes
+https://www.kidsnews.com.au/ask-healthy-harold/look-who-has-australias-healthiest-lunchboxes/news-story/a229c30d5b7b460ae53232fbe941430d
+https://www.reddit.com/r/Officelunch/
+https://www.reddit.com/r/MoneyDiariesACTIVE/comments/u9jz2w/back_to_office_what_do_you_do_for_lunch/
+https://education.qld.gov.au/student/Documents/healthy-lunchbox.doc
