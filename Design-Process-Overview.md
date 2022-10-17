@@ -2,6 +2,8 @@
 
 ## Conference Poster
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/conferenceposter.png">
+
 ## Promotional Material
 
 ### Brochure
