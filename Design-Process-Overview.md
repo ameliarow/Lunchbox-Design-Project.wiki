@@ -23,7 +23,9 @@
 ### Kickstarter Video
 
 ### Website
+This website was created to house the _Lunch Thyme_ prototype and promotional material.
 
+**Link to Website:** [Website](https://ameliarowhani.wixsite.com/lunchthyme)
 # Link to Prototype
 
 instructions for how to deploy and use it, including any login credentials
