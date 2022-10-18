@@ -101,9 +101,9 @@ This task will involve testing the shared lunchbox plan feature in the context s
 ### Outcomes, Results and Findings
 **Family A:**
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3fa.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3fa2.png" height="300">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3fa3.png" height="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3fa.png" height="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3fa2.png" height="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3fa3.png" height="200">
 
 **Family B:**
 
