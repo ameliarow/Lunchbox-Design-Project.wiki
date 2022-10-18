@@ -12,6 +12,18 @@
 
 
 ## Application of Healthy Eating Framework
+Applied principles from the Design to eat smart framework for eating habits
+
+Feedback - showing feedback of user progress through healthiness ratings and family progress which increases motivation and desire for behaviour change
+Education - learn feature educated on food groups and provides realistic lunchbox recommendations
+Advice and reminder - lunchbox planning reminders help users to become aware of their efforts and support engagement
+Monitoring - tracking family progress
+Social influence - motivation and influence from lunchbox community - seeing leaderboards helps motivate users to choose healthier lunchbox items and social support through the feedback chat provides further encouragement and positive reinforcement
+Social - healthy eating support for the whole family-unit leverages social influence to improve eating habits 
+Personalisation - customised lunchbox recommendations and weekly goals help users stay on track and feel supported to achieve realistic steps to healthier lunchbox habits
+
+REFERENCE
+
 
 ## Social and Mobile Theory
 In order to effectively and meaningfully engage high school families to feel motivated to adopt healthier lunchbox habits, the following social and mobile theory guided the entire concept design process and formed a core and fundamental aspect of the entire solution design.
