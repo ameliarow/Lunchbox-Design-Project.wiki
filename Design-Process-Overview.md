@@ -219,6 +219,10 @@ I then worked on refining and designing the final proof-of-concept high-fidelity
 
 _High-Fidelity Prototype Design_
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/finalprototype.jpg" width="700">
+
+_Final Prototype Set Up_
+
 # Group Dynamic
 With the design project carried out within a group setting, as an individual I completed all aspects of the project myself. Group processes involved general domain discussions that complemented the theme of Healthy Lifestyle Education.
 
