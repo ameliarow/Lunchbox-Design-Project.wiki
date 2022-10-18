@@ -134,6 +134,10 @@ This task will involve testing the feature of socially-sharing each family membe
 ### Outcomes, Results and Findings
 **Family A:**
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4fa1.png" height ="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4fa2.png" height ="200">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4fa3.png" height ="200">
+
 **Family B:**
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p4ai.png" height="300">
