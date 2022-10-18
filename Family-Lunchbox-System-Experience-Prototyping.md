@@ -76,6 +76,10 @@ Favourites:
 * Year 9: LCM bar, popcorn, turkey roll
 * Mother B: Caesar salad, fried rice, tabbouleh
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2fa1.png" width="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2fa2.png" width="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p2fa3.png" width="300">
+
 Experience prototyping results and feedback were useful in better understanding the effectiveness of the lunchbox builder and the lunchbox planning process in motivating families to make healthy lunchbox choices. Key results and findings included:
 * Users found the lunchbox builder to be easy and straightforward to use and they particularly liked how the options were laid out so they could pick and choose and they did not have to think too much about what to do
 * Having options laid out was found to be motivating and convenient
