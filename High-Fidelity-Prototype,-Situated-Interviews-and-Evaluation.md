@@ -39,6 +39,11 @@ This prototype and evaluation will involve evaluating the proposed interactivity
 
 **Lunchbox Community Prototype Images** 
 
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/pimage1.jpg" width="400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/pimage2.jpg" width="400">
+
+_Family A Kitchen Bench_
+
 (Note: Images captured from the point of view of myself, the "testing organiser". Names have been omitted.)
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp1.jpg">
