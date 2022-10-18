@@ -197,6 +197,7 @@ This experience prototype aimed to meaningfully test the interactivity and funct
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp1.jpg">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/lunchboxcommunityp2.jpg">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/finalleaderboard.jpg" width="300">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/pimage1.jpg" width="400">
 
 _Lunchbox Community Experience Prototype Features and Evaluation_
 
