@@ -18,7 +18,7 @@
 #lunchthymeapp
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instamain.png" width="500">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instagram2.jpg" width="400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instagram2.jpg" width="500">
 
 ### Kickstarter Video
 
