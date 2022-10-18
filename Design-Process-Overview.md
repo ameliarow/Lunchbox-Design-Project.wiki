@@ -26,6 +26,9 @@
 This website was created to house the _Lunch Thyme_ prototype and promotional material.
 
 **Link to Website:** [Website](https://ameliarowhani.wixsite.com/lunchthyme)
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/website.png" width="700">
+
 # Link to Prototype
 
 instructions for how to deploy and use it, including any login credentials
