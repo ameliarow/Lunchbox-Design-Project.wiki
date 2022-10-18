@@ -14,6 +14,10 @@
 ### Features Guide
 
 ### Social Media 
+@lunchthyme.app
+#lunchthymeapp
+
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instamain.png">
 
 ### Kickstarter Video
 
