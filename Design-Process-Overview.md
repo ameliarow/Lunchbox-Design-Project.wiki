@@ -22,7 +22,7 @@
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instagram2.jpg" width="700">
 
 ### Lunch Thyme Video
-The following video showcases the Lunch Thyme prototype in action.
+The following video showcases the _Lunch Thyme_ prototype in action.
 
 **Link to Video:** [Video](https://youtu.be/JPFeO0diLyE)
 
