@@ -21,7 +21,10 @@
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instamain.png" width="500">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/instagram2.jpg" width="700">
 
-### Kickstarter Video
+### Lunch Thyme Video
+The following video showcases Lunch Thyme in action.
+
+**Link to Video:** [Video](https://youtu.be/JPFeO0diLyE)
 
 ### Website
 This website was created to house the _Lunch Thyme_ prototype and promotional material.
