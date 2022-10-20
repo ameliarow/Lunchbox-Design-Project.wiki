@@ -26,7 +26,7 @@ Interview findings were key in showcasing user behaviours and current lunchbox h
 ## Video Observations
 As part of secondary subdomain research, several video observations were carried out. These video observations were focussed on exploring the diverse issues surrounding school lunchbox preparation and student eating behaviours. This assisted with better understanding the problem and identifying potential areas for further exploration through subsequent user evaluations.
 
-**Video Observations Protocol and Findings Attached:** [Observations](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/Video%20Observations.pdf)
+**Video Observations Attached:** [Observations](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/Video%20Observations.pdf)
 
 ## School Lunchbox Photo Study
 The following lunchbox photo study was conducted to observe the types of lunchboxes students prepare and take for the school day and to determine current perceptions of what it means to eat healthily and whether or not families are following the nutritious food groups guide as laid out by the Australian Government in the [Australian Guide to Healthy Eating](https://www.eatforhealth.gov.au/food-essentials/five-food-groups) and illustrated in the image below.
