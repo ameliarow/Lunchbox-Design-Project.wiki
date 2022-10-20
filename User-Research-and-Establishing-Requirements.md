@@ -38,6 +38,7 @@ Two lunchbox photo studies were completed - one being a Primary Photo Study with
 **School Lunchbox Photo Study Protocol and Results**
 
 **Photo Study Images**
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/lunchboxstudy.jpg">
 
 Findings showcased that most lunchboxes were innutritious and did not contain sufficient food items from each of the five recommended food groups. Only three out of 35 lunchboxes (primary study) had all five food groups and were rated as healthy. Approximately half the lunchboxes were rated as healthy and displayed healthy foods but did not contain enough balanced nutrients from each of the five food groups. This may be due to parents or children not having the right knowledge in terms of what combination of healthy foods to include in their lunchbox for the school day. Most lunchboxes had at least one packaged food item with a large majority containing “junk” foods - including packaged chips, biscuits and sweets. This may be due to students’ desire to have tastier packaged foods as well as parents finding it easier to add packaged items in during the busy morning period, where there is minimal time to prepare or plan the lunchbox. Most lunchboxes had a sandwich consisting of white bread and deli meat, most commonly, ham.
 
