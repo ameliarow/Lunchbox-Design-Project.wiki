@@ -1,14 +1,17 @@
 ## Summary
 
 ## Future Considerations
+From user evaluations, users found _Lunch Thyme’s_ collaborative aspect and lunchbox community to be extremely helpful in increasing their motivation to choose healthy lunchbox items.
 
-* further investigation into Groceries?
-* mobile application
-* Editing food
-* Gamification: challenges
-* swap/borrow challenge: each other pack for each other - from research peers play important role, especially girls, in what eat - therefore it is motivating if ALL involved
-* Recipes/ recipe sharing forum
-* Challenge: will you take one of the top lunches? = badge
+Several key future considerations have been identified from feedback, including:
+* further gamification (lunchbox swaps, building challenges)
+* recipes
+* expansion of the lunchbox community possible paired phone application
+* further investigation into the role groceries may play within the household
+* mobile application opportunities
+* lunchbox builder interface/editing foods
+* recipe sharing forum
+* lunchbox community expansion - more badges, enhance lunchbox library
 
 
 ## Application of _Design to Eat Smart!_ Framework
