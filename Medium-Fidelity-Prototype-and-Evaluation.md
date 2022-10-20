@@ -37,7 +37,7 @@ _"I give up using something if it's not simple."_
 
 _"...it's not the most important."_
 
-In terms of the social family feedback communication feature on the Family Progress page, where family members are able to "chat" and write feedback to other family members, one user found this feature to be redundant due to the fact that you can just speak or chat with your own family at home. _"I don't think you need it, you can talk to your family in the house."_ However, uses liked seeing the overall progress for each family member: _"...the progress is cool to see"_.
+In terms of the social family feedback communication feature on the Family Progress page, where family members are able to "chat" and write feedback to other family members, one user found this feature to be redundant due to the fact that you can just speak or chat with your own family at home. _"I don't think you need it, you can talk to your family in the house."_ However, users liked seeing the overall progress for each family member: _"...the progress is cool to see"_.
 
 An interesting design finding surrounding the Family Progress leaderboard was uncovered through the evaluations. Users liked the leaderboard within the family, however, one high school student suggested to also have other friends or families on the leaderboard to make the feature more motivating and engaging, especially for high school students. This user commented that having such a leaderboard would effectively motivate themselves and even their friends, many of whom eat unhealthy food, to want to eat healthier:
 
