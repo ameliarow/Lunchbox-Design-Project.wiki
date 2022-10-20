@@ -71,7 +71,8 @@ The following high-fidelity prototype was designed on _Figma_ in response to fee
 
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/High%20Fidelity%20Prototyping/highfidesign.jpg">
 
-**PROTOTYPE IMAGE + Link**
+[Link to High Fidelity Interactive Prototype](https://www.figma.com/proto/5bUEyqgucY6Yy9biadGwgS/Lunchbox-Project-HighFi?node-id=28%3A5093&scaling=scale-down&page-id=28%3A5092&starting-point-node-id=28%3A5093)
+[Link to High Fidelity Interactive Prototype File](https://www.figma.com/file/5bUEyqgucY6Yy9biadGwgS/Lunchbox-Project-HighFi?node-id=28%3A5092)
 
 ### Lunch Thyme Features
 The following key features are included in the _Lunch Thyme_ Prototype:
