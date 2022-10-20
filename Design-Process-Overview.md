@@ -15,7 +15,7 @@
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/lunchthymedesignprocess.png">
 
 ### Social Media 
-[@lunchthyme.app](instagram.con/lunchthyme.app)
+[@lunchthyme.app](https://www.instagram.com/lunchthyme.app/?hl=en)
 
 #lunchthymeapp
 
