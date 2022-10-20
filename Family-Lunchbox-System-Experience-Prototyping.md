@@ -114,7 +114,7 @@ This task will involve testing the shared lunchbox plan feature in the context s
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a1.png" height="300">
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p3a2.png" height="300">
 
-Experience prototyping results and feedback were useful in better understanding the effectiveness of the shared weekly lunchbox plan in process in motivating families to make healthy lunchbox choices through increased family awareness and visibility of what each family member is having for lunch. Key results and findings included:
+Experience prototyping results and feedback were useful in better understanding the effectiveness of the shared weekly lunchbox planning process in motivating families to make healthy lunchbox choices through increased family awareness and visibility of what each family member is having for lunch. Key results and findings included:
 * Users enjoyed having a plan of lunchboxes to follow for the two days
 * Users especially liked not having to stress or worry the night before about what they would be taking to school/work
 * It was "fun" for the family to see what each other had planned 
