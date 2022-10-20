@@ -9,7 +9,7 @@ Several key future considerations have been identified from feedback, including:
 * mobile application opportunities for a possible paired phone application
 * lunchbox builder interface/editing foods
 * recipe sharing forum
-* lunchbox community expansion - more badges, enhance lunchbox library
+* lunchbox community expansion - more badges, enhance lunchbox library, potential social platform with profiles
 
 
 ## Application of _Design to Eat Smart!_ Framework
