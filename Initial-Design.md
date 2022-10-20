@@ -25,7 +25,7 @@ _“...family has a great impact on what they [students] eat. So if they see the
 _“Not healthy at all… Especially the older ones, they seem to find it cool to have those snacks... It’s impacting their behaviour… and it’s causing kids to learn unhealthy habits. More awareness needs to be raised”._
 
 ## User Personas
-User research and analysis allowed for the creation of three detailed user personas, highlighting the key needs, frustrations and motivations of potential high school student and high school parent users. These personas were extremely useful in better understanding the intended target audience and aided in informing the concept design and advancing the overall design process to ensur euser needs and expectations remained forefront.
+User research and analysis allowed for the creation of three detailed user personas, highlighting the key needs, frustrations and motivations of potential high school student and high school parent users. These personas were extremely useful in better understanding the intended target audience and aided in informing the concept design and advancing the overall design process to ensure user needs and expectations remained forefront.
 
 ### High School Student Users
 <img src= "https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/User%20Research/persona1.png" width = 700>
