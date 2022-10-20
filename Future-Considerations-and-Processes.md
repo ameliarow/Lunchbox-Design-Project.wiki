@@ -1,7 +1,5 @@
-## Summary
-
 ## Future Considerations
-From user evaluations, users found _Lunch Thyme’s_ collaborative aspect and lunchbox community to be extremely helpful in increasing their motivation to choose healthy lunchbox items.
+From user evaluations, users found _Lunch Thyme’s_ collaborative aspect and lunchbox community to be extremely helpful in increasing their motivation to choose healthy lunchbox items. Collaborating within and amongst other families was found to effectively raise awareness of eating habits and contribute to increased motivation to achieve positive, lasting behaviours.
 
 Several key future considerations have been identified from feedback, including:
 * further gamification (lunchbox swaps, building challenges)
@@ -26,7 +24,7 @@ _Lunch Thyme_ applied principles from the _Design to Eat Smart!_ framework for e
 * Personalisation - customised lunchbox recommendations and weekly goals help users stay on track and feel supported to achieve realistic steps to healthier lunchbox habits
 
 ## Social and Mobile Theory
-In order to effectively and meaningfully engage high school families to feel motivated to adopt healthier lunchbox habits, the following social and mobile theory guided the entire concept design process and formed a core and fundamental aspect of the entire solution design.
+In order to effectively and meaningfully engage high school families to feel motivated to adopt healthier lunchbox habits, the following social and mobile theory guided the entire concept design process and formed a core and fundamental aspect of the entire solution design. 
 
 ### Social Theory
 
