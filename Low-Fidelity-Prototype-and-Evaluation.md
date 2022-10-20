@@ -1,5 +1,5 @@
 ## Summary
-From initial concept design and target user analysis, low-fidelity paper prototypes were consequently produced. Corresponding user evaluations were conducted to investigate the effectiveness, ease of use and perceived usefulness of the current concepts with target family users.
+From initial concept design and target user analysis, low-fidelity paper prototypes were consequently produced. Corresponding user evaluations were conducted to investigate the effectiveness, ease of use and perceived usefulness of the current concept with target family users.
 
 ## Initial Paper Prototype
 I designed an initial family lunchbox planning system paper prototype from previous ideation and brainstorming processes. This design incorporated user insights gained from user and domain research.
