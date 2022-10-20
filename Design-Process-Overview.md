@@ -35,8 +35,12 @@ This website was created to house the _Lunch Thyme_ prototype and promotional ma
 <img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Promotional%20Materials/website.png" width="700">
 
 # Link to Prototype
+Please find the _Lunch Thyme_ prototype here: [Prototype](https://www.figma.com/proto/5bUEyqgucY6Yy9biadGwgS/Lunchbox-Project-HighFi?node-id=28%3A5093&scaling=scale-down&page-id=28%3A5092&starting-point-node-id=28%3A5093)
 
-instructions for how to deploy and use it, including any login credentials
+Please find the _Lunch Thyme_ prototype design file here: [File](https://www.figma.com/file/5bUEyqgucY6Yy9biadGwgS/Lunchbox-Project-HighFi?node-id=28%3A5092)
+
+## Instructions
+To deploy and use the _Lunch Thyme_ prototype, please navigate to the above prototype link and begin interactions. Please note, a selected array of interactions are supported at this stage. Please find the prototype task flow here.
 
 # Summary
 
