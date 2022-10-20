@@ -40,7 +40,7 @@ Please find the _Lunch Thyme_ prototype here: [Prototype](https://www.figma.com/
 Please find the _Lunch Thyme_ prototype design file here: [File](https://www.figma.com/file/5bUEyqgucY6Yy9biadGwgS/Lunchbox-Project-HighFi?node-id=28%3A5092)
 
 ## Instructions
-To deploy and use the _Lunch Thyme_ prototype, please navigate to the above prototype link and begin interactions. Please note, a selected array of interactions are supported at this stage. Please find the prototype task flow here.
+To deploy and use the _Lunch Thyme_ prototype, please navigate to the above prototype link and begin interactions. Please note, a selected array of interactions are supported at this stage, guided by an example family scenario. Please find the prototype task flow and scenario guide here: [Task Flow](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Final%20Prototype%20Resources/Lunch%20Thyme%20Prototype%20Task%20Flow%20(1).pdf).
 
 # Summary
 
