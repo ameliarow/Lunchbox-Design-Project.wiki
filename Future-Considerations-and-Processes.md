@@ -6,9 +6,9 @@ From user evaluations, users found _Lunch Thyme’s_ collaborative aspect and lu
 Several key future considerations have been identified from feedback, including:
 * further gamification (lunchbox swaps, building challenges)
 * recipes
-* expansion of the lunchbox community possible paired phone application
+* expansion of the lunchbox community 
 * further investigation into the role groceries may play within the household
-* mobile application opportunities
+* mobile application opportunities for a possible paired phone application
 * lunchbox builder interface/editing foods
 * recipe sharing forum
 * lunchbox community expansion - more badges, enhance lunchbox library
