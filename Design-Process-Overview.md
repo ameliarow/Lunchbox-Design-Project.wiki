@@ -237,49 +237,56 @@ With the design project carried out within a group setting, as an individual I c
 
 # References
 
-REFERENCES (HEALTHY LUNCHBOXES)
-https://d3n8a8pro7vhmx.cloudfront.net/genr8change/pages/171/attachments/original/1611197478/GenR8_CHange_lunchbox_planner_draft-page-001.jpg?1611197478 
-https://heas.health.vic.gov.au/schools/healthy-lunchboxes 
-https://heas.health.vic.gov.au/sites/default/files/pick-mix-lunchbox-poster.pdf
-https://www.dpvhealth.org.au/app/uploads/2020/08/DPVHealth_-Transition-Pack_HealthyEatingBrochure.pdf
-https://www.mhcs.health.nsw.gov.au/publications/7725/ahs-7725-eng.pdf/@@display-file/file/ahs-7725-eng.pdf
-https://static.wixstatic.com/media/9d5a8d_17b4a24d03ca4d58a33f14bbc0998c56~mv2.jpg/v1/fill/w_690,h_978,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/9d5a8d_17b4a24d03ca4d58a33f14bbc0998c56~mv2.jpg
-https://www.healthylunchboxweek.org.au/balance-the-box
-https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/healthy+living/healthy+eating/healthy+eating+tips/healthy+lunchboxes
-https://www.kidsnews.com.au/ask-healthy-harold/look-who-has-australias-healthiest-lunchboxes/news-story/a229c30d5b7b460ae53232fbe941430d
-https://www.reddit.com/r/Officelunch/
-https://www.reddit.com/r/MoneyDiariesACTIVE/comments/u9jz2w/back_to_office_what_do_you_do_for_lunch/
-https://education.qld.gov.au/student/Documents/healthy-lunchbox.doc
-https://dl.acm.org/doi/10.1145/3421937.3421974
-AIHW 2019 https://www.aihw.gov.au/reports/food-nutrition/poor-diet/contents/poor-diet-in-adults
-https://www.youtube.com/watch?v=0DXV7D4V0QU
-https://www.flinders.edu.au/caring-futures-institute/dietary-assessment-tools
-https://nutritionaustralia.org/uncategorized/healthy-lunchbox-week/
+AIHW. (2019). Poor diet, poor diet in adults. Australian Institute of Health and Welfare. Retrieved from https://www.aihw.gov.au/reports/food-nutrition/poor-diet/contents/poor-diet-in-adults 
 
-https://www.abc.net.au/news/2019-02-12/school-lunch-box-photographs/10759890
+AIHW. (2020). Overweight and obesity among Australian children and adolescents, summary. Australian Institute of Health and Welfare. Retrieved from https://www.aihw.gov.au/reports/overweight-obesity/overweight-obesity-australian-children-adolescents/summary 
 
-https://pubmed.ncbi.nlm.nih.gov/16034359/
+Australian Government. (2022, March 4). What we're doing about overweight and obesity. Australian Government Department of Health and Aged Care. Retrieved from https://www.health.gov.au/health-topics/overweight-and-obesity/what-were-doing 
 
-[https://www1.racgp.org.au/newsgp/clinical/report-exposes-australia’s-bad-dietary-habits](https://www1.racgp.org.au/newsgp/clinical/report-exposes-australia%E2%80%99s-bad-dietary-habits)
+Burin, M. (2019, February 12). See what's inside kids' lunch boxes - in one of our richest suburbs and one of our poorest. ABC News. Retrieved from https://www.abc.net.au/news/2019-02-12/school-lunch-box-photographs/10759890 
 
-https://www.aihw.gov.au/reports/food-nutrition/poor-diet/contents/poor-diet-in-adults
-[3 Lunchbox contents of Australian school children: room for improvement - PubMed](https://pubmed.ncbi.nlm.nih.gov/16034359/)
+Carpiano, R. (2009). Come take a walk with me: The “go-along” interview as a novel method for studying the implications of place for health and well-being. Health & Place, 15(1), 263–272. https://doi.org/10.1016/j.healthplace.2008.05.003 
 
-https://iht.deakin.edu.au/2021/06/no-its-not-just-a-lack-of-control-that-makes-australians-overweight-heres-whats-driving-our-unhealthy-food-habits/ 
+Cox, O. (2017, May 1). Australian Guide to healthy eating. Eat For Health. Retrieved from https://www.eatforhealth.gov.au/guidelines/australian-guide-healthy-eating 
 
-https://www.obesityevidencehub.org.au/collections/trends/adults-australia
+Department of Health. (2019). Summary of proceedings - department of health. Retrieved from https://www.health.gov.au/sites/default/files/documents/2021/03/national-obesity-summit-summary-of-proceedings.pdf 
 
-https://www.aihw.gov.au/reports/overweight-obesity/overweight-obesity-australian-children-adolescents/summary
+Design Xstream. (2022). Toast message animation: Figma community. Figma. Retrieved from https://www.figma.com/community/file/1080080695060402724 
 
-https://www.health.gov.au/sites/default/files/documents/2021/03/national-obesity-summit-summary-of-proceedings.pdf
+DPV Health. (2022). Build Your Own Healthy Lunchbox. Retrieved from https://www.dpvhealth.org.au/app/uploads/2020/08/DPVHealth_-Transition-Pack_HealthyEatingBrochure.pdf 
 
-https://www.health.gov.au/health-topics/overweight-and-obesity/what-were-doing
+Dwyer, J., Needham, L., Simpson, J., & Heeney, E. (2008). Parents report intrapersonal, interpersonal, and environmental barriers to supporting healthy eating and physical activity among their preschoolers. Applied Physiology, Nutrition, And Metabolism, 33(2), 338-346. https://doi.org/10.1139/h07-195
 
+Flinders University. (2020). BRAVE | Thinking Outside The (Lunch)Box. YouTube. Retrieved from https://www.youtube.com/watch?v=0DXV7D4V0QU. 
 
-https://www.eatforhealth.gov.au/guidelines/australian-guide-healthy-eating
+Florence, M., Asbridge, M., & Veugelers, P. (2008). Diet Quality and Academic Performance. Journal Of School Health, 78(4), 209-215. https://doi.org/10.1111/j.1746-1561.2008.00288.x 
 
-https://workplaceinsight.net/workplace-stress-and-busy-schedules-are-biggest-barriers-to-a-healthy-lifestyle-claims-report/
+Franklin, N. (2018, June 14). Workplace stress and busy schedules are biggest barriers to a healthy lifestyle, claims report. Workplace Insight. Retrieved from https://workplaceinsight.net/workplace-stress-and-busy-schedules-are-biggest-barriers-to-a-healthy-lifestyle-claims-report/ 
 
-Carpiano, 2009
+Healthy Eating Advisory Service. (2022, September 26). Healthy lunchboxes. Retrieved 2022, from https://heas.health.vic.gov.au/schools/healthy-lunchboxes 
 
-figma notification?
+Jones, G. (2014). Australian Bureau of Statistics research finds two kids in every classroom will go hungry. The Courier-Mail. https://www.couriermail.com.au/lifestyle/food/australian-bureau-of-statistics-research-finds-two-kids-in-every-classroom-will-go-hungry/news-story/d51d3a9a7c2391bda5e630360157e246 
+
+Kelly, B., Hardy, L., Howlett, S., King, L., Farrell, L., & Hattersley, L. (2010). Opening up Australian preschoolers' lunchboxes. Australian And New Zealand Journal Of Public Health, 34(3), 288-292. https://doi.org/10.1111/j.1753-6405.2010.00528.x 
+
+KidsNews. (2022, March 25). Look who has Australia's healthiest lunchboxes. KidsNews. Retrieved from https://www.kidsnews.com.au/ask-healthy-harold/look-who-has-australias-healthiest-lunchboxes/news-story/a229c30d5b7b460ae53232fbe941430d 
+
+Neumark-Sztainer, D., Hannan, P., Story, M., Croll, J., & Perry, C. (2003). Family meal patterns: Associations with sociodemographic characteristics and improved dietary intake among adolescents. Journal Of The American Dietetic Association, 103(3), 317-322. https://doi.org/10.1053/jada.2003.50048
+
+Nutrition Australia. (2022). Balance the box. Healthy Lunch Box. Retrieved from https://www.healthylunchboxweek.org.au/balance-the-box 
+
+Obesity Evidence Hub. (2022). Obesity trends in Australian adults. Obesity Evidence Hub. Retrieved from https://www.obesityevidencehub.org.au/collections/trends/adults-australia 
+
+SA Health. (2022). Healthy lunchboxes. Government of South Australia. Retrieved from https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/healthy+living/healthy+eating/healthy+eating+tips/healthy+lunchboxes 
+
+Sacks, G., & Schultz, S. (2021, June 16). No, it's not just a lack of control that makes Australians overweight. here's what's driving our unhealthy food habits. Institute for Health Transformation. Retrieved from https://iht.deakin.edu.au/2021/06/no-its-not-just-a-lack-of-control-that-makes-australians-overweight-heres-whats-driving-our-unhealthy-food-habits/ 
+
+Sanigorski, A. M., Bell, A. C., Kremer, P. J., & Swinburn, B. A. (2005). Lunchbox contents of Australian school children: Room for improvement. European Journal of Clinical Nutrition, 59(11), 1310–1316. https://doi.org/10.1038/sj.ejcn.1602244 
+
+Sato, K., Kobayashi, S., Yamaguchi, M., Sakata, R., Sasaki, Y., Murayama, C., & Kondo, N. (2021). Working from home and dietary changes during the COVID-19 pandemic: A longitudinal study of health app (CALO mama) users. Appetite, 165, 105323. https://doi.org/10.1016/j.appet.2021.105323 
+
+Schaefbauer, C., Khan, D., Le, A., Sczechowski, G., & Siek, K. (2015). Snack Buddy. Proceedings Of The 18Th ACM Conference On Computer Supported Cooperative Work &Amp; Social Computing. https://doi.org/10.1145/2675133.2675180
+
+Woodley, M. (2019). Report exposes Australia's Bad Dietary Habits. NewsGP. Retrieved from https://www1.racgp.org.au/newsgp/clinical/report-exposes-australia%E2%80%99s-bad-dietary-habits 
+
+Zhang, Z., Han, T., Swystun, J., Sakamoto, Y., & Irani, P. (2020). Design to eat smart. Proceedings of the 14th EAI International Conference on Pervasive Computing Technologies for Healthcare. https://doi.org/10.1145/3421937.3421974 
