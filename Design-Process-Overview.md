@@ -63,7 +63,7 @@ In order to effectively and meaningfully engage high school families to feel mot
 
 **Awareness:** collaborative lunchbox planning weekly “calendar” displays each family member’s lunchbox plan for the week and healthiness ratings for each family member raise awareness within the family regarding how healthy everyone is eating. The system encourages each family member (user) to see their individual progress and the progress of each other through family progress. Families can also become more aware regarding what other families are taking for lunch through the explore top lunchboxes library in the lunchbox community.
 
-**Activity Traces + Visibility + Presence:** notification to meal plan each week alongside healthy eating progress (healthiness ratings and progress breakdown visible to all family members). Family members can also favourite different lunchbox foods and see the visibility of other family members' favourites (through family favourites) as they build their own lunchbox in the lunchbox builder. This helps to motivate users further by showing other family members' lunchbox items, which aids in giving more diverse ideas for what to take as lunch. The lunchbox community also showcases interactive visibility of the progress and engagement of each family. Through the feedback chat, families can see if another family has favourited a lunchbox, reacting to a message or sent a cheer (a form of visual encouragement from a family to the other families).
+**Activity Traces + Visibility + Presence:** notification to meal plan each week alongside healthy eating progress (healthiness ratings and progress breakdown visible to all family members). Family members can also favourite different lunchbox foods and see the visibility of other family members' favourites (through family favourites) as they build their own lunchbox in the lunchbox builder. This helps to motivate users further by showing other family members' lunchbox items, which aids in giving more diverse ideas for what to take as lunch. The lunchbox community also showcases interactive visibility of the progress and engagement of each family. Through the feedback chat, families can see if another family has favourited a lunchbox, reacted to a message or sent a cheer (a form of visual encouragement from a family to the other families).
 
 **Mutual Learning:** users can learn off one another by seeing what other family member’s are packing in their lunchboxes and learning what is healthy (through the healthiness ratings) and “borrowing” these items for their own plan. Favourites for each person can also be seen and users can learn each other's favourite items.
 
@@ -77,7 +77,7 @@ In order to effectively and meaningfully engage high school families to feel mot
 
 **Context-specific:** the system is designed to be used within the family in a family household.
 
-**Form:** the system comprises a web-based tablet application on a tablet device on the kitchen bench (with option mobile application).
+**Form:** the system comprises a web-based tablet application on a tablet device on the kitchen bench (with optional mobile application).
 
 **Public/Private:** the system is designed for private use within the family household and with a small group of personally-connected families within the lunchbox community.
 
