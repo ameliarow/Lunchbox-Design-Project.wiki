@@ -20,8 +20,7 @@ This task will involve testing the notifications feature of the app. The followi
 
 ### Outcomes, Results and Findings
 
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family1.jpg" height="400">
-<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1family2.jpg" height="400">
+<img src="https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/p1.jpg" height="400">
 
 [User Lunchbox Builder Sample Responses](https://github.com/ameliarow/Lunchbox-Design-Project/blob/main/Experience%20Prototyping/lunchboxbuilderresponses.pdf)
 
